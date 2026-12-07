@@ -1,0 +1,4700 @@
+[
+  {
+    "input": {
+      "crop": "ware",
+      "irrigation": "rain",
+      "acres": 20,
+      "stage": "potato-0",
+      "plan": "monthly"
+    },
+    "expected": {
+      "price": 70,
+      "baseline": 3.4,
+      "potential": 8,
+      "gap": 4.6,
+      "stageShare": 0.4,
+      "deliveryShare": 0.4,
+      "months": 5,
+      "extraPerAcre": 0.736,
+      "extraTonnes": 14.72,
+      "revenue": 1030400,
+      "revenueUsd": 7987.59689922481,
+      "revenuePerAcre": 51520,
+      "rate": 200,
+      "seasonPrice": 20000,
+      "seasonUsd": 155.038759689922,
+      "seasonPerAcre": 1000,
+      "priceShare": 0.0194099378881988,
+      "returnMultiple": 51.52
+    }
+  },
+  {
+    "input": {
+      "crop": "ware",
+      "irrigation": "rain",
+      "acres": 20,
+      "stage": "potato-0",
+      "plan": "fortnightly"
+    },
+    "expected": {
+      "price": 70,
+      "baseline": 3.4,
+      "potential": 8,
+      "gap": 4.6,
+      "stageShare": 0.4,
+      "deliveryShare": 0.6,
+      "months": 5,
+      "extraPerAcre": 1.104,
+      "extraTonnes": 22.08,
+      "revenue": 1545600,
+      "revenueUsd": 11981.3953488372,
+      "revenuePerAcre": 77280,
+      "rate": 350,
+      "seasonPrice": 35000,
+      "seasonUsd": 271.317829457364,
+      "seasonPerAcre": 1750,
+      "priceShare": 0.0226449275362319,
+      "returnMultiple": 44.16
+    }
+  },
+  {
+    "input": {
+      "crop": "ware",
+      "irrigation": "rain",
+      "acres": 20,
+      "stage": "potato-0",
+      "plan": "weekly"
+    },
+    "expected": {
+      "price": 70,
+      "baseline": 3.4,
+      "potential": 8,
+      "gap": 4.6,
+      "stageShare": 0.4,
+      "deliveryShare": 0.8,
+      "months": 5,
+      "extraPerAcre": 1.472,
+      "extraTonnes": 29.44,
+      "revenue": 2060800,
+      "revenueUsd": 15975.1937984496,
+      "revenuePerAcre": 103040,
+      "rate": 500,
+      "seasonPrice": 50000,
+      "seasonUsd": 387.596899224806,
+      "seasonPerAcre": 2500,
+      "priceShare": 0.0242624223602485,
+      "returnMultiple": 41.216
+    }
+  },
+  {
+    "input": {
+      "crop": "ware",
+      "irrigation": "rain",
+      "acres": 20,
+      "stage": "potato-1",
+      "plan": "monthly"
+    },
+    "expected": {
+      "price": 70,
+      "baseline": 3.4,
+      "potential": 8,
+      "gap": 4.6,
+      "stageShare": 0.35,
+      "deliveryShare": 0.4,
+      "months": 4.5,
+      "extraPerAcre": 0.644,
+      "extraTonnes": 12.88,
+      "revenue": 901600,
+      "revenueUsd": 6989.14728682171,
+      "revenuePerAcre": 45080,
+      "rate": 200,
+      "seasonPrice": 18000,
+      "seasonUsd": 139.53488372093,
+      "seasonPerAcre": 900,
+      "priceShare": 0.0199645075421473,
+      "returnMultiple": 50.0888888888889
+    }
+  },
+  {
+    "input": {
+      "crop": "ware",
+      "irrigation": "rain",
+      "acres": 20,
+      "stage": "potato-1",
+      "plan": "fortnightly"
+    },
+    "expected": {
+      "price": 70,
+      "baseline": 3.4,
+      "potential": 8,
+      "gap": 4.6,
+      "stageShare": 0.35,
+      "deliveryShare": 0.6,
+      "months": 4.5,
+      "extraPerAcre": 0.966,
+      "extraTonnes": 19.32,
+      "revenue": 1352400,
+      "revenueUsd": 10483.7209302326,
+      "revenuePerAcre": 67620,
+      "rate": 350,
+      "seasonPrice": 31500,
+      "seasonUsd": 244.186046511628,
+      "seasonPerAcre": 1575,
+      "priceShare": 0.0232919254658385,
+      "returnMultiple": 42.9333333333333
+    }
+  },
+  {
+    "input": {
+      "crop": "ware",
+      "irrigation": "rain",
+      "acres": 20,
+      "stage": "potato-1",
+      "plan": "weekly"
+    },
+    "expected": {
+      "price": 70,
+      "baseline": 3.4,
+      "potential": 8,
+      "gap": 4.6,
+      "stageShare": 0.35,
+      "deliveryShare": 0.8,
+      "months": 4.5,
+      "extraPerAcre": 1.288,
+      "extraTonnes": 25.76,
+      "revenue": 1803200,
+      "revenueUsd": 13978.2945736434,
+      "revenuePerAcre": 90160,
+      "rate": 500,
+      "seasonPrice": 45000,
+      "seasonUsd": 348.837209302326,
+      "seasonPerAcre": 2250,
+      "priceShare": 0.0249556344276841,
+      "returnMultiple": 40.0711111111111
+    }
+  },
+  {
+    "input": {
+      "crop": "ware",
+      "irrigation": "rain",
+      "acres": 20,
+      "stage": "potato-2",
+      "plan": "monthly"
+    },
+    "expected": {
+      "price": 70,
+      "baseline": 3.4,
+      "potential": 8,
+      "gap": 4.6,
+      "stageShare": 0.3,
+      "deliveryShare": 0.4,
+      "months": 4,
+      "extraPerAcre": 0.552,
+      "extraTonnes": 11.04,
+      "revenue": 772800,
+      "revenueUsd": 5990.69767441861,
+      "revenuePerAcre": 38640,
+      "rate": 200,
+      "seasonPrice": 16000,
+      "seasonUsd": 124.031007751938,
+      "seasonPerAcre": 800,
+      "priceShare": 0.020703933747412,
+      "returnMultiple": 48.3
+    }
+  },
+  {
+    "input": {
+      "crop": "ware",
+      "irrigation": "rain",
+      "acres": 20,
+      "stage": "potato-2",
+      "plan": "fortnightly"
+    },
+    "expected": {
+      "price": 70,
+      "baseline": 3.4,
+      "potential": 8,
+      "gap": 4.6,
+      "stageShare": 0.3,
+      "deliveryShare": 0.6,
+      "months": 4,
+      "extraPerAcre": 0.828,
+      "extraTonnes": 16.56,
+      "revenue": 1159200,
+      "revenueUsd": 8986.04651162791,
+      "revenuePerAcre": 57960,
+      "rate": 350,
+      "seasonPrice": 28000,
+      "seasonUsd": 217.054263565891,
+      "seasonPerAcre": 1400,
+      "priceShare": 0.0241545893719807,
+      "returnMultiple": 41.4
+    }
+  },
+  {
+    "input": {
+      "crop": "ware",
+      "irrigation": "rain",
+      "acres": 20,
+      "stage": "potato-2",
+      "plan": "weekly"
+    },
+    "expected": {
+      "price": 70,
+      "baseline": 3.4,
+      "potential": 8,
+      "gap": 4.6,
+      "stageShare": 0.3,
+      "deliveryShare": 0.8,
+      "months": 4,
+      "extraPerAcre": 1.104,
+      "extraTonnes": 22.08,
+      "revenue": 1545600,
+      "revenueUsd": 11981.3953488372,
+      "revenuePerAcre": 77280,
+      "rate": 500,
+      "seasonPrice": 40000,
+      "seasonUsd": 310.077519379845,
+      "seasonPerAcre": 2000,
+      "priceShare": 0.025879917184265,
+      "returnMultiple": 38.64
+    }
+  },
+  {
+    "input": {
+      "crop": "ware",
+      "irrigation": "rain",
+      "acres": 20,
+      "stage": "potato-3",
+      "plan": "monthly"
+    },
+    "expected": {
+      "price": 70,
+      "baseline": 3.4,
+      "potential": 8,
+      "gap": 4.6,
+      "stageShare": 0.25,
+      "deliveryShare": 0.4,
+      "months": 3,
+      "extraPerAcre": 0.46,
+      "extraTonnes": 9.2,
+      "revenue": 644000,
+      "revenueUsd": 4992.2480620155,
+      "revenuePerAcre": 32200,
+      "rate": 200,
+      "seasonPrice": 15000,
+      "seasonUsd": 116.279069767442,
+      "seasonPerAcre": 750,
+      "priceShare": 0.0232919254658385,
+      "returnMultiple": 42.9333333333333
+    }
+  },
+  {
+    "input": {
+      "crop": "ware",
+      "irrigation": "rain",
+      "acres": 20,
+      "stage": "potato-3",
+      "plan": "fortnightly"
+    },
+    "expected": {
+      "price": 70,
+      "baseline": 3.4,
+      "potential": 8,
+      "gap": 4.6,
+      "stageShare": 0.25,
+      "deliveryShare": 0.6,
+      "months": 3,
+      "extraPerAcre": 0.69,
+      "extraTonnes": 13.8,
+      "revenue": 966000,
+      "revenueUsd": 7488.37209302326,
+      "revenuePerAcre": 48300,
+      "rate": 350,
+      "seasonPrice": 21000,
+      "seasonUsd": 162.790697674419,
+      "seasonPerAcre": 1050,
+      "priceShare": 0.0217391304347826,
+      "returnMultiple": 46
+    }
+  },
+  {
+    "input": {
+      "crop": "ware",
+      "irrigation": "rain",
+      "acres": 20,
+      "stage": "potato-3",
+      "plan": "weekly"
+    },
+    "expected": {
+      "price": 70,
+      "baseline": 3.4,
+      "potential": 8,
+      "gap": 4.6,
+      "stageShare": 0.25,
+      "deliveryShare": 0.8,
+      "months": 3,
+      "extraPerAcre": 0.92,
+      "extraTonnes": 18.4,
+      "revenue": 1288000,
+      "revenueUsd": 9984.49612403101,
+      "revenuePerAcre": 64400,
+      "rate": 500,
+      "seasonPrice": 30000,
+      "seasonUsd": 232.558139534884,
+      "seasonPerAcre": 1500,
+      "priceShare": 0.0232919254658385,
+      "returnMultiple": 42.9333333333333
+    }
+  },
+  {
+    "input": {
+      "crop": "ware",
+      "irrigation": "rain",
+      "acres": 20,
+      "stage": "potato-4",
+      "plan": "monthly"
+    },
+    "expected": {
+      "price": 70,
+      "baseline": 3.4,
+      "potential": 8,
+      "gap": 4.6,
+      "stageShare": 0.12,
+      "deliveryShare": 0.4,
+      "months": 2,
+      "extraPerAcre": 0.2208,
+      "extraTonnes": 4.416,
+      "revenue": 309120,
+      "revenueUsd": 2396.27906976744,
+      "revenuePerAcre": 15456,
+      "rate": 200,
+      "seasonPrice": 15000,
+      "seasonUsd": 116.279069767442,
+      "seasonPerAcre": 750,
+      "priceShare": 0.0485248447204969,
+      "returnMultiple": 20.608
+    }
+  },
+  {
+    "input": {
+      "crop": "ware",
+      "irrigation": "rain",
+      "acres": 20,
+      "stage": "potato-4",
+      "plan": "fortnightly"
+    },
+    "expected": {
+      "price": 70,
+      "baseline": 3.4,
+      "potential": 8,
+      "gap": 4.6,
+      "stageShare": 0.12,
+      "deliveryShare": 0.6,
+      "months": 2,
+      "extraPerAcre": 0.3312,
+      "extraTonnes": 6.624,
+      "revenue": 463680,
+      "revenueUsd": 3594.41860465116,
+      "revenuePerAcre": 23184,
+      "rate": 350,
+      "seasonPrice": 15000,
+      "seasonUsd": 116.279069767442,
+      "seasonPerAcre": 750,
+      "priceShare": 0.0323498964803313,
+      "returnMultiple": 30.912
+    }
+  },
+  {
+    "input": {
+      "crop": "ware",
+      "irrigation": "rain",
+      "acres": 20,
+      "stage": "potato-4",
+      "plan": "weekly"
+    },
+    "expected": {
+      "price": 70,
+      "baseline": 3.4,
+      "potential": 8,
+      "gap": 4.6,
+      "stageShare": 0.12,
+      "deliveryShare": 0.8,
+      "months": 2,
+      "extraPerAcre": 0.4416,
+      "extraTonnes": 8.832,
+      "revenue": 618240,
+      "revenueUsd": 4792.55813953488,
+      "revenuePerAcre": 30912,
+      "rate": 500,
+      "seasonPrice": 20000,
+      "seasonUsd": 155.038759689922,
+      "seasonPerAcre": 1000,
+      "priceShare": 0.0323498964803313,
+      "returnMultiple": 30.912
+    }
+  },
+  {
+    "input": {
+      "crop": "ware",
+      "irrigation": "rain",
+      "acres": 20,
+      "stage": "potato-5",
+      "plan": "monthly"
+    },
+    "expected": {
+      "price": 70,
+      "baseline": 3.4,
+      "potential": 8,
+      "gap": 4.6,
+      "stageShare": 0.05,
+      "deliveryShare": 0.4,
+      "months": 1,
+      "extraPerAcre": 0.092,
+      "extraTonnes": 1.84,
+      "revenue": 128800,
+      "revenueUsd": 998.449612403101,
+      "revenuePerAcre": 6440,
+      "rate": 200,
+      "seasonPrice": 15000,
+      "seasonUsd": 116.279069767442,
+      "seasonPerAcre": 750,
+      "priceShare": 0.116459627329193,
+      "returnMultiple": 8.58666666666667
+    }
+  },
+  {
+    "input": {
+      "crop": "ware",
+      "irrigation": "rain",
+      "acres": 20,
+      "stage": "potato-5",
+      "plan": "fortnightly"
+    },
+    "expected": {
+      "price": 70,
+      "baseline": 3.4,
+      "potential": 8,
+      "gap": 4.6,
+      "stageShare": 0.05,
+      "deliveryShare": 0.6,
+      "months": 1,
+      "extraPerAcre": 0.138,
+      "extraTonnes": 2.76,
+      "revenue": 193200,
+      "revenueUsd": 1497.67441860465,
+      "revenuePerAcre": 9660,
+      "rate": 350,
+      "seasonPrice": 15000,
+      "seasonUsd": 116.279069767442,
+      "seasonPerAcre": 750,
+      "priceShare": 0.077639751552795,
+      "returnMultiple": 12.88
+    }
+  },
+  {
+    "input": {
+      "crop": "ware",
+      "irrigation": "rain",
+      "acres": 20,
+      "stage": "potato-5",
+      "plan": "weekly"
+    },
+    "expected": {
+      "price": 70,
+      "baseline": 3.4,
+      "potential": 8,
+      "gap": 4.6,
+      "stageShare": 0.05,
+      "deliveryShare": 0.8,
+      "months": 1,
+      "extraPerAcre": 0.184,
+      "extraTonnes": 3.68,
+      "revenue": 257600,
+      "revenueUsd": 1996.8992248062,
+      "revenuePerAcre": 12880,
+      "rate": 500,
+      "seasonPrice": 15000,
+      "seasonUsd": 116.279069767442,
+      "seasonPerAcre": 750,
+      "priceShare": 0.0582298136645963,
+      "returnMultiple": 17.1733333333333
+    }
+  },
+  {
+    "input": {
+      "crop": "ware",
+      "irrigation": "furrow",
+      "acres": 20,
+      "stage": "potato-0",
+      "plan": "monthly"
+    },
+    "expected": {
+      "price": 70,
+      "baseline": 4,
+      "potential": 10,
+      "gap": 6,
+      "stageShare": 0.4,
+      "deliveryShare": 0.4,
+      "months": 5,
+      "extraPerAcre": 0.96,
+      "extraTonnes": 19.2,
+      "revenue": 1344000,
+      "revenueUsd": 10418.6046511628,
+      "revenuePerAcre": 67200,
+      "rate": 200,
+      "seasonPrice": 20000,
+      "seasonUsd": 155.038759689922,
+      "seasonPerAcre": 1000,
+      "priceShare": 0.0148809523809524,
+      "returnMultiple": 67.2
+    }
+  },
+  {
+    "input": {
+      "crop": "ware",
+      "irrigation": "furrow",
+      "acres": 20,
+      "stage": "potato-0",
+      "plan": "fortnightly"
+    },
+    "expected": {
+      "price": 70,
+      "baseline": 4,
+      "potential": 10,
+      "gap": 6,
+      "stageShare": 0.4,
+      "deliveryShare": 0.6,
+      "months": 5,
+      "extraPerAcre": 1.44,
+      "extraTonnes": 28.8,
+      "revenue": 2016000,
+      "revenueUsd": 15627.9069767442,
+      "revenuePerAcre": 100800,
+      "rate": 350,
+      "seasonPrice": 35000,
+      "seasonUsd": 271.317829457364,
+      "seasonPerAcre": 1750,
+      "priceShare": 0.0173611111111111,
+      "returnMultiple": 57.6
+    }
+  },
+  {
+    "input": {
+      "crop": "ware",
+      "irrigation": "furrow",
+      "acres": 20,
+      "stage": "potato-0",
+      "plan": "weekly"
+    },
+    "expected": {
+      "price": 70,
+      "baseline": 4,
+      "potential": 10,
+      "gap": 6,
+      "stageShare": 0.4,
+      "deliveryShare": 0.8,
+      "months": 5,
+      "extraPerAcre": 1.92,
+      "extraTonnes": 38.4,
+      "revenue": 2688000,
+      "revenueUsd": 20837.2093023256,
+      "revenuePerAcre": 134400,
+      "rate": 500,
+      "seasonPrice": 50000,
+      "seasonUsd": 387.596899224806,
+      "seasonPerAcre": 2500,
+      "priceShare": 0.0186011904761905,
+      "returnMultiple": 53.76
+    }
+  },
+  {
+    "input": {
+      "crop": "ware",
+      "irrigation": "furrow",
+      "acres": 20,
+      "stage": "potato-1",
+      "plan": "monthly"
+    },
+    "expected": {
+      "price": 70,
+      "baseline": 4,
+      "potential": 10,
+      "gap": 6,
+      "stageShare": 0.35,
+      "deliveryShare": 0.4,
+      "months": 4.5,
+      "extraPerAcre": 0.84,
+      "extraTonnes": 16.8,
+      "revenue": 1176000,
+      "revenueUsd": 9116.27906976744,
+      "revenuePerAcre": 58800,
+      "rate": 200,
+      "seasonPrice": 18000,
+      "seasonUsd": 139.53488372093,
+      "seasonPerAcre": 900,
+      "priceShare": 0.0153061224489796,
+      "returnMultiple": 65.3333333333333
+    }
+  },
+  {
+    "input": {
+      "crop": "ware",
+      "irrigation": "furrow",
+      "acres": 20,
+      "stage": "potato-1",
+      "plan": "fortnightly"
+    },
+    "expected": {
+      "price": 70,
+      "baseline": 4,
+      "potential": 10,
+      "gap": 6,
+      "stageShare": 0.35,
+      "deliveryShare": 0.6,
+      "months": 4.5,
+      "extraPerAcre": 1.26,
+      "extraTonnes": 25.2,
+      "revenue": 1764000,
+      "revenueUsd": 13674.4186046512,
+      "revenuePerAcre": 88200,
+      "rate": 350,
+      "seasonPrice": 31500,
+      "seasonUsd": 244.186046511628,
+      "seasonPerAcre": 1575,
+      "priceShare": 0.0178571428571429,
+      "returnMultiple": 56
+    }
+  },
+  {
+    "input": {
+      "crop": "ware",
+      "irrigation": "furrow",
+      "acres": 20,
+      "stage": "potato-1",
+      "plan": "weekly"
+    },
+    "expected": {
+      "price": 70,
+      "baseline": 4,
+      "potential": 10,
+      "gap": 6,
+      "stageShare": 0.35,
+      "deliveryShare": 0.8,
+      "months": 4.5,
+      "extraPerAcre": 1.68,
+      "extraTonnes": 33.6,
+      "revenue": 2352000,
+      "revenueUsd": 18232.5581395349,
+      "revenuePerAcre": 117600,
+      "rate": 500,
+      "seasonPrice": 45000,
+      "seasonUsd": 348.837209302326,
+      "seasonPerAcre": 2250,
+      "priceShare": 0.0191326530612245,
+      "returnMultiple": 52.2666666666667
+    }
+  },
+  {
+    "input": {
+      "crop": "ware",
+      "irrigation": "furrow",
+      "acres": 20,
+      "stage": "potato-2",
+      "plan": "monthly"
+    },
+    "expected": {
+      "price": 70,
+      "baseline": 4,
+      "potential": 10,
+      "gap": 6,
+      "stageShare": 0.3,
+      "deliveryShare": 0.4,
+      "months": 4,
+      "extraPerAcre": 0.72,
+      "extraTonnes": 14.4,
+      "revenue": 1008000,
+      "revenueUsd": 7813.95348837209,
+      "revenuePerAcre": 50400,
+      "rate": 200,
+      "seasonPrice": 16000,
+      "seasonUsd": 124.031007751938,
+      "seasonPerAcre": 800,
+      "priceShare": 0.0158730158730159,
+      "returnMultiple": 63
+    }
+  },
+  {
+    "input": {
+      "crop": "ware",
+      "irrigation": "furrow",
+      "acres": 20,
+      "stage": "potato-2",
+      "plan": "fortnightly"
+    },
+    "expected": {
+      "price": 70,
+      "baseline": 4,
+      "potential": 10,
+      "gap": 6,
+      "stageShare": 0.3,
+      "deliveryShare": 0.6,
+      "months": 4,
+      "extraPerAcre": 1.08,
+      "extraTonnes": 21.6,
+      "revenue": 1512000,
+      "revenueUsd": 11720.9302325581,
+      "revenuePerAcre": 75600,
+      "rate": 350,
+      "seasonPrice": 28000,
+      "seasonUsd": 217.054263565891,
+      "seasonPerAcre": 1400,
+      "priceShare": 0.0185185185185185,
+      "returnMultiple": 54
+    }
+  },
+  {
+    "input": {
+      "crop": "ware",
+      "irrigation": "furrow",
+      "acres": 20,
+      "stage": "potato-2",
+      "plan": "weekly"
+    },
+    "expected": {
+      "price": 70,
+      "baseline": 4,
+      "potential": 10,
+      "gap": 6,
+      "stageShare": 0.3,
+      "deliveryShare": 0.8,
+      "months": 4,
+      "extraPerAcre": 1.44,
+      "extraTonnes": 28.8,
+      "revenue": 2016000,
+      "revenueUsd": 15627.9069767442,
+      "revenuePerAcre": 100800,
+      "rate": 500,
+      "seasonPrice": 40000,
+      "seasonUsd": 310.077519379845,
+      "seasonPerAcre": 2000,
+      "priceShare": 0.0198412698412698,
+      "returnMultiple": 50.4
+    }
+  },
+  {
+    "input": {
+      "crop": "ware",
+      "irrigation": "furrow",
+      "acres": 20,
+      "stage": "potato-3",
+      "plan": "monthly"
+    },
+    "expected": {
+      "price": 70,
+      "baseline": 4,
+      "potential": 10,
+      "gap": 6,
+      "stageShare": 0.25,
+      "deliveryShare": 0.4,
+      "months": 3,
+      "extraPerAcre": 0.6,
+      "extraTonnes": 12,
+      "revenue": 840000,
+      "revenueUsd": 6511.62790697675,
+      "revenuePerAcre": 42000,
+      "rate": 200,
+      "seasonPrice": 15000,
+      "seasonUsd": 116.279069767442,
+      "seasonPerAcre": 750,
+      "priceShare": 0.0178571428571429,
+      "returnMultiple": 56
+    }
+  },
+  {
+    "input": {
+      "crop": "ware",
+      "irrigation": "furrow",
+      "acres": 20,
+      "stage": "potato-3",
+      "plan": "fortnightly"
+    },
+    "expected": {
+      "price": 70,
+      "baseline": 4,
+      "potential": 10,
+      "gap": 6,
+      "stageShare": 0.25,
+      "deliveryShare": 0.6,
+      "months": 3,
+      "extraPerAcre": 0.9,
+      "extraTonnes": 18,
+      "revenue": 1260000,
+      "revenueUsd": 9767.44186046512,
+      "revenuePerAcre": 63000,
+      "rate": 350,
+      "seasonPrice": 21000,
+      "seasonUsd": 162.790697674419,
+      "seasonPerAcre": 1050,
+      "priceShare": 0.0166666666666667,
+      "returnMultiple": 60
+    }
+  },
+  {
+    "input": {
+      "crop": "ware",
+      "irrigation": "furrow",
+      "acres": 20,
+      "stage": "potato-3",
+      "plan": "weekly"
+    },
+    "expected": {
+      "price": 70,
+      "baseline": 4,
+      "potential": 10,
+      "gap": 6,
+      "stageShare": 0.25,
+      "deliveryShare": 0.8,
+      "months": 3,
+      "extraPerAcre": 1.2,
+      "extraTonnes": 24,
+      "revenue": 1680000,
+      "revenueUsd": 13023.2558139535,
+      "revenuePerAcre": 84000,
+      "rate": 500,
+      "seasonPrice": 30000,
+      "seasonUsd": 232.558139534884,
+      "seasonPerAcre": 1500,
+      "priceShare": 0.0178571428571429,
+      "returnMultiple": 56
+    }
+  },
+  {
+    "input": {
+      "crop": "ware",
+      "irrigation": "furrow",
+      "acres": 20,
+      "stage": "potato-4",
+      "plan": "monthly"
+    },
+    "expected": {
+      "price": 70,
+      "baseline": 4,
+      "potential": 10,
+      "gap": 6,
+      "stageShare": 0.12,
+      "deliveryShare": 0.4,
+      "months": 2,
+      "extraPerAcre": 0.288,
+      "extraTonnes": 5.76,
+      "revenue": 403200,
+      "revenueUsd": 3125.58139534884,
+      "revenuePerAcre": 20160,
+      "rate": 200,
+      "seasonPrice": 15000,
+      "seasonUsd": 116.279069767442,
+      "seasonPerAcre": 750,
+      "priceShare": 0.037202380952381,
+      "returnMultiple": 26.88
+    }
+  },
+  {
+    "input": {
+      "crop": "ware",
+      "irrigation": "furrow",
+      "acres": 20,
+      "stage": "potato-4",
+      "plan": "fortnightly"
+    },
+    "expected": {
+      "price": 70,
+      "baseline": 4,
+      "potential": 10,
+      "gap": 6,
+      "stageShare": 0.12,
+      "deliveryShare": 0.6,
+      "months": 2,
+      "extraPerAcre": 0.432,
+      "extraTonnes": 8.64,
+      "revenue": 604800,
+      "revenueUsd": 4688.37209302326,
+      "revenuePerAcre": 30240,
+      "rate": 350,
+      "seasonPrice": 15000,
+      "seasonUsd": 116.279069767442,
+      "seasonPerAcre": 750,
+      "priceShare": 0.0248015873015873,
+      "returnMultiple": 40.32
+    }
+  },
+  {
+    "input": {
+      "crop": "ware",
+      "irrigation": "furrow",
+      "acres": 20,
+      "stage": "potato-4",
+      "plan": "weekly"
+    },
+    "expected": {
+      "price": 70,
+      "baseline": 4,
+      "potential": 10,
+      "gap": 6,
+      "stageShare": 0.12,
+      "deliveryShare": 0.8,
+      "months": 2,
+      "extraPerAcre": 0.576,
+      "extraTonnes": 11.52,
+      "revenue": 806400,
+      "revenueUsd": 6251.16279069768,
+      "revenuePerAcre": 40320,
+      "rate": 500,
+      "seasonPrice": 20000,
+      "seasonUsd": 155.038759689922,
+      "seasonPerAcre": 1000,
+      "priceShare": 0.0248015873015873,
+      "returnMultiple": 40.32
+    }
+  },
+  {
+    "input": {
+      "crop": "ware",
+      "irrigation": "furrow",
+      "acres": 20,
+      "stage": "potato-5",
+      "plan": "monthly"
+    },
+    "expected": {
+      "price": 70,
+      "baseline": 4,
+      "potential": 10,
+      "gap": 6,
+      "stageShare": 0.05,
+      "deliveryShare": 0.4,
+      "months": 1,
+      "extraPerAcre": 0.12,
+      "extraTonnes": 2.4,
+      "revenue": 168000,
+      "revenueUsd": 1302.32558139535,
+      "revenuePerAcre": 8400,
+      "rate": 200,
+      "seasonPrice": 15000,
+      "seasonUsd": 116.279069767442,
+      "seasonPerAcre": 750,
+      "priceShare": 0.0892857142857143,
+      "returnMultiple": 11.2
+    }
+  },
+  {
+    "input": {
+      "crop": "ware",
+      "irrigation": "furrow",
+      "acres": 20,
+      "stage": "potato-5",
+      "plan": "fortnightly"
+    },
+    "expected": {
+      "price": 70,
+      "baseline": 4,
+      "potential": 10,
+      "gap": 6,
+      "stageShare": 0.05,
+      "deliveryShare": 0.6,
+      "months": 1,
+      "extraPerAcre": 0.18,
+      "extraTonnes": 3.6,
+      "revenue": 252000,
+      "revenueUsd": 1953.48837209302,
+      "revenuePerAcre": 12600,
+      "rate": 350,
+      "seasonPrice": 15000,
+      "seasonUsd": 116.279069767442,
+      "seasonPerAcre": 750,
+      "priceShare": 0.0595238095238095,
+      "returnMultiple": 16.8
+    }
+  },
+  {
+    "input": {
+      "crop": "ware",
+      "irrigation": "furrow",
+      "acres": 20,
+      "stage": "potato-5",
+      "plan": "weekly"
+    },
+    "expected": {
+      "price": 70,
+      "baseline": 4,
+      "potential": 10,
+      "gap": 6,
+      "stageShare": 0.05,
+      "deliveryShare": 0.8,
+      "months": 1,
+      "extraPerAcre": 0.24,
+      "extraTonnes": 4.8,
+      "revenue": 336000,
+      "revenueUsd": 2604.6511627907,
+      "revenuePerAcre": 16800,
+      "rate": 500,
+      "seasonPrice": 15000,
+      "seasonUsd": 116.279069767442,
+      "seasonPerAcre": 750,
+      "priceShare": 0.0446428571428571,
+      "returnMultiple": 22.4
+    }
+  },
+  {
+    "input": {
+      "crop": "ware",
+      "irrigation": "drip",
+      "acres": 20,
+      "stage": "potato-0",
+      "plan": "monthly"
+    },
+    "expected": {
+      "price": 70,
+      "baseline": 4.2,
+      "potential": 11,
+      "gap": 6.8,
+      "stageShare": 0.4,
+      "deliveryShare": 0.4,
+      "months": 5,
+      "extraPerAcre": 1.088,
+      "extraTonnes": 21.76,
+      "revenue": 1523200,
+      "revenueUsd": 11807.7519379845,
+      "revenuePerAcre": 76160,
+      "rate": 200,
+      "seasonPrice": 20000,
+      "seasonUsd": 155.038759689922,
+      "seasonPerAcre": 1000,
+      "priceShare": 0.0131302521008403,
+      "returnMultiple": 76.16
+    }
+  },
+  {
+    "input": {
+      "crop": "ware",
+      "irrigation": "drip",
+      "acres": 20,
+      "stage": "potato-0",
+      "plan": "fortnightly"
+    },
+    "expected": {
+      "price": 70,
+      "baseline": 4.2,
+      "potential": 11,
+      "gap": 6.8,
+      "stageShare": 0.4,
+      "deliveryShare": 0.6,
+      "months": 5,
+      "extraPerAcre": 1.632,
+      "extraTonnes": 32.64,
+      "revenue": 2284800,
+      "revenueUsd": 17711.6279069767,
+      "revenuePerAcre": 114240,
+      "rate": 350,
+      "seasonPrice": 35000,
+      "seasonUsd": 271.317829457364,
+      "seasonPerAcre": 1750,
+      "priceShare": 0.0153186274509804,
+      "returnMultiple": 65.28
+    }
+  },
+  {
+    "input": {
+      "crop": "ware",
+      "irrigation": "drip",
+      "acres": 20,
+      "stage": "potato-0",
+      "plan": "weekly"
+    },
+    "expected": {
+      "price": 70,
+      "baseline": 4.2,
+      "potential": 11,
+      "gap": 6.8,
+      "stageShare": 0.4,
+      "deliveryShare": 0.8,
+      "months": 5,
+      "extraPerAcre": 2.176,
+      "extraTonnes": 43.52,
+      "revenue": 3046400,
+      "revenueUsd": 23615.503875969,
+      "revenuePerAcre": 152320,
+      "rate": 500,
+      "seasonPrice": 50000,
+      "seasonUsd": 387.596899224806,
+      "seasonPerAcre": 2500,
+      "priceShare": 0.0164128151260504,
+      "returnMultiple": 60.928
+    }
+  },
+  {
+    "input": {
+      "crop": "ware",
+      "irrigation": "drip",
+      "acres": 20,
+      "stage": "potato-1",
+      "plan": "monthly"
+    },
+    "expected": {
+      "price": 70,
+      "baseline": 4.2,
+      "potential": 11,
+      "gap": 6.8,
+      "stageShare": 0.35,
+      "deliveryShare": 0.4,
+      "months": 4.5,
+      "extraPerAcre": 0.952,
+      "extraTonnes": 19.04,
+      "revenue": 1332800,
+      "revenueUsd": 10331.7829457364,
+      "revenuePerAcre": 66640,
+      "rate": 200,
+      "seasonPrice": 18000,
+      "seasonUsd": 139.53488372093,
+      "seasonPerAcre": 900,
+      "priceShare": 0.0135054021608643,
+      "returnMultiple": 74.0444444444445
+    }
+  },
+  {
+    "input": {
+      "crop": "ware",
+      "irrigation": "drip",
+      "acres": 20,
+      "stage": "potato-1",
+      "plan": "fortnightly"
+    },
+    "expected": {
+      "price": 70,
+      "baseline": 4.2,
+      "potential": 11,
+      "gap": 6.8,
+      "stageShare": 0.35,
+      "deliveryShare": 0.6,
+      "months": 4.5,
+      "extraPerAcre": 1.428,
+      "extraTonnes": 28.56,
+      "revenue": 1999200,
+      "revenueUsd": 15497.6744186047,
+      "revenuePerAcre": 99960,
+      "rate": 350,
+      "seasonPrice": 31500,
+      "seasonUsd": 244.186046511628,
+      "seasonPerAcre": 1575,
+      "priceShare": 0.0157563025210084,
+      "returnMultiple": 63.4666666666667
+    }
+  },
+  {
+    "input": {
+      "crop": "ware",
+      "irrigation": "drip",
+      "acres": 20,
+      "stage": "potato-1",
+      "plan": "weekly"
+    },
+    "expected": {
+      "price": 70,
+      "baseline": 4.2,
+      "potential": 11,
+      "gap": 6.8,
+      "stageShare": 0.35,
+      "deliveryShare": 0.8,
+      "months": 4.5,
+      "extraPerAcre": 1.904,
+      "extraTonnes": 38.08,
+      "revenue": 2665600,
+      "revenueUsd": 20663.5658914729,
+      "revenuePerAcre": 133280,
+      "rate": 500,
+      "seasonPrice": 45000,
+      "seasonUsd": 348.837209302326,
+      "seasonPerAcre": 2250,
+      "priceShare": 0.0168817527010804,
+      "returnMultiple": 59.2355555555556
+    }
+  },
+  {
+    "input": {
+      "crop": "ware",
+      "irrigation": "drip",
+      "acres": 20,
+      "stage": "potato-2",
+      "plan": "monthly"
+    },
+    "expected": {
+      "price": 70,
+      "baseline": 4.2,
+      "potential": 11,
+      "gap": 6.8,
+      "stageShare": 0.3,
+      "deliveryShare": 0.4,
+      "months": 4,
+      "extraPerAcre": 0.816,
+      "extraTonnes": 16.32,
+      "revenue": 1142400,
+      "revenueUsd": 8855.81395348837,
+      "revenuePerAcre": 57120,
+      "rate": 200,
+      "seasonPrice": 16000,
+      "seasonUsd": 124.031007751938,
+      "seasonPerAcre": 800,
+      "priceShare": 0.0140056022408964,
+      "returnMultiple": 71.4
+    }
+  },
+  {
+    "input": {
+      "crop": "ware",
+      "irrigation": "drip",
+      "acres": 20,
+      "stage": "potato-2",
+      "plan": "fortnightly"
+    },
+    "expected": {
+      "price": 70,
+      "baseline": 4.2,
+      "potential": 11,
+      "gap": 6.8,
+      "stageShare": 0.3,
+      "deliveryShare": 0.6,
+      "months": 4,
+      "extraPerAcre": 1.224,
+      "extraTonnes": 24.48,
+      "revenue": 1713600,
+      "revenueUsd": 13283.7209302326,
+      "revenuePerAcre": 85680,
+      "rate": 350,
+      "seasonPrice": 28000,
+      "seasonUsd": 217.054263565891,
+      "seasonPerAcre": 1400,
+      "priceShare": 0.0163398692810458,
+      "returnMultiple": 61.2
+    }
+  },
+  {
+    "input": {
+      "crop": "ware",
+      "irrigation": "drip",
+      "acres": 20,
+      "stage": "potato-2",
+      "plan": "weekly"
+    },
+    "expected": {
+      "price": 70,
+      "baseline": 4.2,
+      "potential": 11,
+      "gap": 6.8,
+      "stageShare": 0.3,
+      "deliveryShare": 0.8,
+      "months": 4,
+      "extraPerAcre": 1.632,
+      "extraTonnes": 32.64,
+      "revenue": 2284800,
+      "revenueUsd": 17711.6279069767,
+      "revenuePerAcre": 114240,
+      "rate": 500,
+      "seasonPrice": 40000,
+      "seasonUsd": 310.077519379845,
+      "seasonPerAcre": 2000,
+      "priceShare": 0.0175070028011205,
+      "returnMultiple": 57.12
+    }
+  },
+  {
+    "input": {
+      "crop": "ware",
+      "irrigation": "drip",
+      "acres": 20,
+      "stage": "potato-3",
+      "plan": "monthly"
+    },
+    "expected": {
+      "price": 70,
+      "baseline": 4.2,
+      "potential": 11,
+      "gap": 6.8,
+      "stageShare": 0.25,
+      "deliveryShare": 0.4,
+      "months": 3,
+      "extraPerAcre": 0.68,
+      "extraTonnes": 13.6,
+      "revenue": 952000,
+      "revenueUsd": 7379.84496124031,
+      "revenuePerAcre": 47600,
+      "rate": 200,
+      "seasonPrice": 15000,
+      "seasonUsd": 116.279069767442,
+      "seasonPerAcre": 750,
+      "priceShare": 0.0157563025210084,
+      "returnMultiple": 63.4666666666667
+    }
+  },
+  {
+    "input": {
+      "crop": "ware",
+      "irrigation": "drip",
+      "acres": 20,
+      "stage": "potato-3",
+      "plan": "fortnightly"
+    },
+    "expected": {
+      "price": 70,
+      "baseline": 4.2,
+      "potential": 11,
+      "gap": 6.8,
+      "stageShare": 0.25,
+      "deliveryShare": 0.6,
+      "months": 3,
+      "extraPerAcre": 1.02,
+      "extraTonnes": 20.4,
+      "revenue": 1428000,
+      "revenueUsd": 11069.7674418605,
+      "revenuePerAcre": 71400,
+      "rate": 350,
+      "seasonPrice": 21000,
+      "seasonUsd": 162.790697674419,
+      "seasonPerAcre": 1050,
+      "priceShare": 0.0147058823529412,
+      "returnMultiple": 68
+    }
+  },
+  {
+    "input": {
+      "crop": "ware",
+      "irrigation": "drip",
+      "acres": 20,
+      "stage": "potato-3",
+      "plan": "weekly"
+    },
+    "expected": {
+      "price": 70,
+      "baseline": 4.2,
+      "potential": 11,
+      "gap": 6.8,
+      "stageShare": 0.25,
+      "deliveryShare": 0.8,
+      "months": 3,
+      "extraPerAcre": 1.36,
+      "extraTonnes": 27.2,
+      "revenue": 1904000,
+      "revenueUsd": 14759.6899224806,
+      "revenuePerAcre": 95200,
+      "rate": 500,
+      "seasonPrice": 30000,
+      "seasonUsd": 232.558139534884,
+      "seasonPerAcre": 1500,
+      "priceShare": 0.0157563025210084,
+      "returnMultiple": 63.4666666666667
+    }
+  },
+  {
+    "input": {
+      "crop": "ware",
+      "irrigation": "drip",
+      "acres": 20,
+      "stage": "potato-4",
+      "plan": "monthly"
+    },
+    "expected": {
+      "price": 70,
+      "baseline": 4.2,
+      "potential": 11,
+      "gap": 6.8,
+      "stageShare": 0.12,
+      "deliveryShare": 0.4,
+      "months": 2,
+      "extraPerAcre": 0.3264,
+      "extraTonnes": 6.528,
+      "revenue": 456960,
+      "revenueUsd": 3542.32558139535,
+      "revenuePerAcre": 22848,
+      "rate": 200,
+      "seasonPrice": 15000,
+      "seasonUsd": 116.279069767442,
+      "seasonPerAcre": 750,
+      "priceShare": 0.0328256302521008,
+      "returnMultiple": 30.464
+    }
+  },
+  {
+    "input": {
+      "crop": "ware",
+      "irrigation": "drip",
+      "acres": 20,
+      "stage": "potato-4",
+      "plan": "fortnightly"
+    },
+    "expected": {
+      "price": 70,
+      "baseline": 4.2,
+      "potential": 11,
+      "gap": 6.8,
+      "stageShare": 0.12,
+      "deliveryShare": 0.6,
+      "months": 2,
+      "extraPerAcre": 0.4896,
+      "extraTonnes": 9.792,
+      "revenue": 685440,
+      "revenueUsd": 5313.48837209302,
+      "revenuePerAcre": 34272,
+      "rate": 350,
+      "seasonPrice": 15000,
+      "seasonUsd": 116.279069767442,
+      "seasonPerAcre": 750,
+      "priceShare": 0.0218837535014006,
+      "returnMultiple": 45.696
+    }
+  },
+  {
+    "input": {
+      "crop": "ware",
+      "irrigation": "drip",
+      "acres": 20,
+      "stage": "potato-4",
+      "plan": "weekly"
+    },
+    "expected": {
+      "price": 70,
+      "baseline": 4.2,
+      "potential": 11,
+      "gap": 6.8,
+      "stageShare": 0.12,
+      "deliveryShare": 0.8,
+      "months": 2,
+      "extraPerAcre": 0.6528,
+      "extraTonnes": 13.056,
+      "revenue": 913920,
+      "revenueUsd": 7084.6511627907,
+      "revenuePerAcre": 45696,
+      "rate": 500,
+      "seasonPrice": 20000,
+      "seasonUsd": 155.038759689922,
+      "seasonPerAcre": 1000,
+      "priceShare": 0.0218837535014006,
+      "returnMultiple": 45.696
+    }
+  },
+  {
+    "input": {
+      "crop": "ware",
+      "irrigation": "drip",
+      "acres": 20,
+      "stage": "potato-5",
+      "plan": "monthly"
+    },
+    "expected": {
+      "price": 70,
+      "baseline": 4.2,
+      "potential": 11,
+      "gap": 6.8,
+      "stageShare": 0.05,
+      "deliveryShare": 0.4,
+      "months": 1,
+      "extraPerAcre": 0.136,
+      "extraTonnes": 2.72,
+      "revenue": 190400,
+      "revenueUsd": 1475.96899224806,
+      "revenuePerAcre": 9520,
+      "rate": 200,
+      "seasonPrice": 15000,
+      "seasonUsd": 116.279069767442,
+      "seasonPerAcre": 750,
+      "priceShare": 0.078781512605042,
+      "returnMultiple": 12.6933333333333
+    }
+  },
+  {
+    "input": {
+      "crop": "ware",
+      "irrigation": "drip",
+      "acres": 20,
+      "stage": "potato-5",
+      "plan": "fortnightly"
+    },
+    "expected": {
+      "price": 70,
+      "baseline": 4.2,
+      "potential": 11,
+      "gap": 6.8,
+      "stageShare": 0.05,
+      "deliveryShare": 0.6,
+      "months": 1,
+      "extraPerAcre": 0.204,
+      "extraTonnes": 4.08,
+      "revenue": 285600,
+      "revenueUsd": 2213.95348837209,
+      "revenuePerAcre": 14280,
+      "rate": 350,
+      "seasonPrice": 15000,
+      "seasonUsd": 116.279069767442,
+      "seasonPerAcre": 750,
+      "priceShare": 0.0525210084033613,
+      "returnMultiple": 19.04
+    }
+  },
+  {
+    "input": {
+      "crop": "ware",
+      "irrigation": "drip",
+      "acres": 20,
+      "stage": "potato-5",
+      "plan": "weekly"
+    },
+    "expected": {
+      "price": 70,
+      "baseline": 4.2,
+      "potential": 11,
+      "gap": 6.8,
+      "stageShare": 0.05,
+      "deliveryShare": 0.8,
+      "months": 1,
+      "extraPerAcre": 0.272,
+      "extraTonnes": 5.44,
+      "revenue": 380800,
+      "revenueUsd": 2951.93798449612,
+      "revenuePerAcre": 19040,
+      "rate": 500,
+      "seasonPrice": 15000,
+      "seasonUsd": 116.279069767442,
+      "seasonPerAcre": 750,
+      "priceShare": 0.039390756302521,
+      "returnMultiple": 25.3866666666667
+    }
+  },
+  {
+    "input": {
+      "crop": "seed",
+      "irrigation": "rain",
+      "acres": 20,
+      "stage": "potato-0",
+      "plan": "monthly"
+    },
+    "expected": {
+      "price": 84,
+      "baseline": 3.4,
+      "potential": 8,
+      "gap": 4.6,
+      "stageShare": 0.4,
+      "deliveryShare": 0.4,
+      "months": 5,
+      "extraPerAcre": 0.736,
+      "extraTonnes": 14.72,
+      "revenue": 1236480,
+      "revenueUsd": 9585.11627906977,
+      "revenuePerAcre": 61824,
+      "rate": 200,
+      "seasonPrice": 20000,
+      "seasonUsd": 155.038759689922,
+      "seasonPerAcre": 1000,
+      "priceShare": 0.0161749482401656,
+      "returnMultiple": 61.824
+    }
+  },
+  {
+    "input": {
+      "crop": "seed",
+      "irrigation": "rain",
+      "acres": 20,
+      "stage": "potato-0",
+      "plan": "fortnightly"
+    },
+    "expected": {
+      "price": 84,
+      "baseline": 3.4,
+      "potential": 8,
+      "gap": 4.6,
+      "stageShare": 0.4,
+      "deliveryShare": 0.6,
+      "months": 5,
+      "extraPerAcre": 1.104,
+      "extraTonnes": 22.08,
+      "revenue": 1854720,
+      "revenueUsd": 14377.6744186047,
+      "revenuePerAcre": 92736,
+      "rate": 350,
+      "seasonPrice": 35000,
+      "seasonUsd": 271.317829457364,
+      "seasonPerAcre": 1750,
+      "priceShare": 0.0188707729468599,
+      "returnMultiple": 52.992
+    }
+  },
+  {
+    "input": {
+      "crop": "seed",
+      "irrigation": "rain",
+      "acres": 20,
+      "stage": "potato-0",
+      "plan": "weekly"
+    },
+    "expected": {
+      "price": 84,
+      "baseline": 3.4,
+      "potential": 8,
+      "gap": 4.6,
+      "stageShare": 0.4,
+      "deliveryShare": 0.8,
+      "months": 5,
+      "extraPerAcre": 1.472,
+      "extraTonnes": 29.44,
+      "revenue": 2472960,
+      "revenueUsd": 19170.2325581395,
+      "revenuePerAcre": 123648,
+      "rate": 500,
+      "seasonPrice": 50000,
+      "seasonUsd": 387.596899224806,
+      "seasonPerAcre": 2500,
+      "priceShare": 0.020218685300207,
+      "returnMultiple": 49.4592
+    }
+  },
+  {
+    "input": {
+      "crop": "seed",
+      "irrigation": "rain",
+      "acres": 20,
+      "stage": "potato-1",
+      "plan": "monthly"
+    },
+    "expected": {
+      "price": 84,
+      "baseline": 3.4,
+      "potential": 8,
+      "gap": 4.6,
+      "stageShare": 0.35,
+      "deliveryShare": 0.4,
+      "months": 4.5,
+      "extraPerAcre": 0.644,
+      "extraTonnes": 12.88,
+      "revenue": 1081920,
+      "revenueUsd": 8386.97674418605,
+      "revenuePerAcre": 54096,
+      "rate": 200,
+      "seasonPrice": 18000,
+      "seasonUsd": 139.53488372093,
+      "seasonPerAcre": 900,
+      "priceShare": 0.0166370896184561,
+      "returnMultiple": 60.1066666666667
+    }
+  },
+  {
+    "input": {
+      "crop": "seed",
+      "irrigation": "rain",
+      "acres": 20,
+      "stage": "potato-1",
+      "plan": "fortnightly"
+    },
+    "expected": {
+      "price": 84,
+      "baseline": 3.4,
+      "potential": 8,
+      "gap": 4.6,
+      "stageShare": 0.35,
+      "deliveryShare": 0.6,
+      "months": 4.5,
+      "extraPerAcre": 0.966,
+      "extraTonnes": 19.32,
+      "revenue": 1622880,
+      "revenueUsd": 12580.4651162791,
+      "revenuePerAcre": 81144,
+      "rate": 350,
+      "seasonPrice": 31500,
+      "seasonUsd": 244.186046511628,
+      "seasonPerAcre": 1575,
+      "priceShare": 0.0194099378881988,
+      "returnMultiple": 51.52
+    }
+  },
+  {
+    "input": {
+      "crop": "seed",
+      "irrigation": "rain",
+      "acres": 20,
+      "stage": "potato-1",
+      "plan": "weekly"
+    },
+    "expected": {
+      "price": 84,
+      "baseline": 3.4,
+      "potential": 8,
+      "gap": 4.6,
+      "stageShare": 0.35,
+      "deliveryShare": 0.8,
+      "months": 4.5,
+      "extraPerAcre": 1.288,
+      "extraTonnes": 25.76,
+      "revenue": 2163840,
+      "revenueUsd": 16773.9534883721,
+      "revenuePerAcre": 108192,
+      "rate": 500,
+      "seasonPrice": 45000,
+      "seasonUsd": 348.837209302326,
+      "seasonPerAcre": 2250,
+      "priceShare": 0.0207963620230701,
+      "returnMultiple": 48.0853333333333
+    }
+  },
+  {
+    "input": {
+      "crop": "seed",
+      "irrigation": "rain",
+      "acres": 20,
+      "stage": "potato-2",
+      "plan": "monthly"
+    },
+    "expected": {
+      "price": 84,
+      "baseline": 3.4,
+      "potential": 8,
+      "gap": 4.6,
+      "stageShare": 0.3,
+      "deliveryShare": 0.4,
+      "months": 4,
+      "extraPerAcre": 0.552,
+      "extraTonnes": 11.04,
+      "revenue": 927360,
+      "revenueUsd": 7188.83720930233,
+      "revenuePerAcre": 46368,
+      "rate": 200,
+      "seasonPrice": 16000,
+      "seasonUsd": 124.031007751938,
+      "seasonPerAcre": 800,
+      "priceShare": 0.0172532781228433,
+      "returnMultiple": 57.96
+    }
+  },
+  {
+    "input": {
+      "crop": "seed",
+      "irrigation": "rain",
+      "acres": 20,
+      "stage": "potato-2",
+      "plan": "fortnightly"
+    },
+    "expected": {
+      "price": 84,
+      "baseline": 3.4,
+      "potential": 8,
+      "gap": 4.6,
+      "stageShare": 0.3,
+      "deliveryShare": 0.6,
+      "months": 4,
+      "extraPerAcre": 0.828,
+      "extraTonnes": 16.56,
+      "revenue": 1391040,
+      "revenueUsd": 10783.2558139535,
+      "revenuePerAcre": 69552,
+      "rate": 350,
+      "seasonPrice": 28000,
+      "seasonUsd": 217.054263565891,
+      "seasonPerAcre": 1400,
+      "priceShare": 0.0201288244766506,
+      "returnMultiple": 49.68
+    }
+  },
+  {
+    "input": {
+      "crop": "seed",
+      "irrigation": "rain",
+      "acres": 20,
+      "stage": "potato-2",
+      "plan": "weekly"
+    },
+    "expected": {
+      "price": 84,
+      "baseline": 3.4,
+      "potential": 8,
+      "gap": 4.6,
+      "stageShare": 0.3,
+      "deliveryShare": 0.8,
+      "months": 4,
+      "extraPerAcre": 1.104,
+      "extraTonnes": 22.08,
+      "revenue": 1854720,
+      "revenueUsd": 14377.6744186047,
+      "revenuePerAcre": 92736,
+      "rate": 500,
+      "seasonPrice": 40000,
+      "seasonUsd": 310.077519379845,
+      "seasonPerAcre": 2000,
+      "priceShare": 0.0215665976535542,
+      "returnMultiple": 46.368
+    }
+  },
+  {
+    "input": {
+      "crop": "seed",
+      "irrigation": "rain",
+      "acres": 20,
+      "stage": "potato-3",
+      "plan": "monthly"
+    },
+    "expected": {
+      "price": 84,
+      "baseline": 3.4,
+      "potential": 8,
+      "gap": 4.6,
+      "stageShare": 0.25,
+      "deliveryShare": 0.4,
+      "months": 3,
+      "extraPerAcre": 0.46,
+      "extraTonnes": 9.2,
+      "revenue": 772800,
+      "revenueUsd": 5990.69767441861,
+      "revenuePerAcre": 38640,
+      "rate": 200,
+      "seasonPrice": 15000,
+      "seasonUsd": 116.279069767442,
+      "seasonPerAcre": 750,
+      "priceShare": 0.0194099378881988,
+      "returnMultiple": 51.52
+    }
+  },
+  {
+    "input": {
+      "crop": "seed",
+      "irrigation": "rain",
+      "acres": 20,
+      "stage": "potato-3",
+      "plan": "fortnightly"
+    },
+    "expected": {
+      "price": 84,
+      "baseline": 3.4,
+      "potential": 8,
+      "gap": 4.6,
+      "stageShare": 0.25,
+      "deliveryShare": 0.6,
+      "months": 3,
+      "extraPerAcre": 0.69,
+      "extraTonnes": 13.8,
+      "revenue": 1159200,
+      "revenueUsd": 8986.04651162791,
+      "revenuePerAcre": 57960,
+      "rate": 350,
+      "seasonPrice": 21000,
+      "seasonUsd": 162.790697674419,
+      "seasonPerAcre": 1050,
+      "priceShare": 0.0181159420289855,
+      "returnMultiple": 55.2
+    }
+  },
+  {
+    "input": {
+      "crop": "seed",
+      "irrigation": "rain",
+      "acres": 20,
+      "stage": "potato-3",
+      "plan": "weekly"
+    },
+    "expected": {
+      "price": 84,
+      "baseline": 3.4,
+      "potential": 8,
+      "gap": 4.6,
+      "stageShare": 0.25,
+      "deliveryShare": 0.8,
+      "months": 3,
+      "extraPerAcre": 0.92,
+      "extraTonnes": 18.4,
+      "revenue": 1545600,
+      "revenueUsd": 11981.3953488372,
+      "revenuePerAcre": 77280,
+      "rate": 500,
+      "seasonPrice": 30000,
+      "seasonUsd": 232.558139534884,
+      "seasonPerAcre": 1500,
+      "priceShare": 0.0194099378881988,
+      "returnMultiple": 51.52
+    }
+  },
+  {
+    "input": {
+      "crop": "seed",
+      "irrigation": "rain",
+      "acres": 20,
+      "stage": "potato-4",
+      "plan": "monthly"
+    },
+    "expected": {
+      "price": 84,
+      "baseline": 3.4,
+      "potential": 8,
+      "gap": 4.6,
+      "stageShare": 0.12,
+      "deliveryShare": 0.4,
+      "months": 2,
+      "extraPerAcre": 0.2208,
+      "extraTonnes": 4.416,
+      "revenue": 370944,
+      "revenueUsd": 2875.53488372093,
+      "revenuePerAcre": 18547.2,
+      "rate": 200,
+      "seasonPrice": 15000,
+      "seasonUsd": 116.279069767442,
+      "seasonPerAcre": 750,
+      "priceShare": 0.0404373706004141,
+      "returnMultiple": 24.7296
+    }
+  },
+  {
+    "input": {
+      "crop": "seed",
+      "irrigation": "rain",
+      "acres": 20,
+      "stage": "potato-4",
+      "plan": "fortnightly"
+    },
+    "expected": {
+      "price": 84,
+      "baseline": 3.4,
+      "potential": 8,
+      "gap": 4.6,
+      "stageShare": 0.12,
+      "deliveryShare": 0.6,
+      "months": 2,
+      "extraPerAcre": 0.3312,
+      "extraTonnes": 6.624,
+      "revenue": 556416,
+      "revenueUsd": 4313.30232558139,
+      "revenuePerAcre": 27820.8,
+      "rate": 350,
+      "seasonPrice": 15000,
+      "seasonUsd": 116.279069767442,
+      "seasonPerAcre": 750,
+      "priceShare": 0.0269582470669427,
+      "returnMultiple": 37.0944
+    }
+  },
+  {
+    "input": {
+      "crop": "seed",
+      "irrigation": "rain",
+      "acres": 20,
+      "stage": "potato-4",
+      "plan": "weekly"
+    },
+    "expected": {
+      "price": 84,
+      "baseline": 3.4,
+      "potential": 8,
+      "gap": 4.6,
+      "stageShare": 0.12,
+      "deliveryShare": 0.8,
+      "months": 2,
+      "extraPerAcre": 0.4416,
+      "extraTonnes": 8.832,
+      "revenue": 741888,
+      "revenueUsd": 5751.06976744186,
+      "revenuePerAcre": 37094.4,
+      "rate": 500,
+      "seasonPrice": 20000,
+      "seasonUsd": 155.038759689922,
+      "seasonPerAcre": 1000,
+      "priceShare": 0.0269582470669427,
+      "returnMultiple": 37.0944
+    }
+  },
+  {
+    "input": {
+      "crop": "seed",
+      "irrigation": "rain",
+      "acres": 20,
+      "stage": "potato-5",
+      "plan": "monthly"
+    },
+    "expected": {
+      "price": 84,
+      "baseline": 3.4,
+      "potential": 8,
+      "gap": 4.6,
+      "stageShare": 0.05,
+      "deliveryShare": 0.4,
+      "months": 1,
+      "extraPerAcre": 0.092,
+      "extraTonnes": 1.84,
+      "revenue": 154560,
+      "revenueUsd": 1198.13953488372,
+      "revenuePerAcre": 7728,
+      "rate": 200,
+      "seasonPrice": 15000,
+      "seasonUsd": 116.279069767442,
+      "seasonPerAcre": 750,
+      "priceShare": 0.0970496894409938,
+      "returnMultiple": 10.304
+    }
+  },
+  {
+    "input": {
+      "crop": "seed",
+      "irrigation": "rain",
+      "acres": 20,
+      "stage": "potato-5",
+      "plan": "fortnightly"
+    },
+    "expected": {
+      "price": 84,
+      "baseline": 3.4,
+      "potential": 8,
+      "gap": 4.6,
+      "stageShare": 0.05,
+      "deliveryShare": 0.6,
+      "months": 1,
+      "extraPerAcre": 0.138,
+      "extraTonnes": 2.76,
+      "revenue": 231840,
+      "revenueUsd": 1797.20930232558,
+      "revenuePerAcre": 11592,
+      "rate": 350,
+      "seasonPrice": 15000,
+      "seasonUsd": 116.279069767442,
+      "seasonPerAcre": 750,
+      "priceShare": 0.0646997929606625,
+      "returnMultiple": 15.456
+    }
+  },
+  {
+    "input": {
+      "crop": "seed",
+      "irrigation": "rain",
+      "acres": 20,
+      "stage": "potato-5",
+      "plan": "weekly"
+    },
+    "expected": {
+      "price": 84,
+      "baseline": 3.4,
+      "potential": 8,
+      "gap": 4.6,
+      "stageShare": 0.05,
+      "deliveryShare": 0.8,
+      "months": 1,
+      "extraPerAcre": 0.184,
+      "extraTonnes": 3.68,
+      "revenue": 309120,
+      "revenueUsd": 2396.27906976744,
+      "revenuePerAcre": 15456,
+      "rate": 500,
+      "seasonPrice": 15000,
+      "seasonUsd": 116.279069767442,
+      "seasonPerAcre": 750,
+      "priceShare": 0.0485248447204969,
+      "returnMultiple": 20.608
+    }
+  },
+  {
+    "input": {
+      "crop": "seed",
+      "irrigation": "furrow",
+      "acres": 20,
+      "stage": "potato-0",
+      "plan": "monthly"
+    },
+    "expected": {
+      "price": 84,
+      "baseline": 4,
+      "potential": 10,
+      "gap": 6,
+      "stageShare": 0.4,
+      "deliveryShare": 0.4,
+      "months": 5,
+      "extraPerAcre": 0.96,
+      "extraTonnes": 19.2,
+      "revenue": 1612800,
+      "revenueUsd": 12502.3255813954,
+      "revenuePerAcre": 80640,
+      "rate": 200,
+      "seasonPrice": 20000,
+      "seasonUsd": 155.038759689922,
+      "seasonPerAcre": 1000,
+      "priceShare": 0.0124007936507936,
+      "returnMultiple": 80.64
+    }
+  },
+  {
+    "input": {
+      "crop": "seed",
+      "irrigation": "furrow",
+      "acres": 20,
+      "stage": "potato-0",
+      "plan": "fortnightly"
+    },
+    "expected": {
+      "price": 84,
+      "baseline": 4,
+      "potential": 10,
+      "gap": 6,
+      "stageShare": 0.4,
+      "deliveryShare": 0.6,
+      "months": 5,
+      "extraPerAcre": 1.44,
+      "extraTonnes": 28.8,
+      "revenue": 2419200,
+      "revenueUsd": 18753.488372093,
+      "revenuePerAcre": 120960,
+      "rate": 350,
+      "seasonPrice": 35000,
+      "seasonUsd": 271.317829457364,
+      "seasonPerAcre": 1750,
+      "priceShare": 0.0144675925925926,
+      "returnMultiple": 69.12
+    }
+  },
+  {
+    "input": {
+      "crop": "seed",
+      "irrigation": "furrow",
+      "acres": 20,
+      "stage": "potato-0",
+      "plan": "weekly"
+    },
+    "expected": {
+      "price": 84,
+      "baseline": 4,
+      "potential": 10,
+      "gap": 6,
+      "stageShare": 0.4,
+      "deliveryShare": 0.8,
+      "months": 5,
+      "extraPerAcre": 1.92,
+      "extraTonnes": 38.4,
+      "revenue": 3225600,
+      "revenueUsd": 25004.6511627907,
+      "revenuePerAcre": 161280,
+      "rate": 500,
+      "seasonPrice": 50000,
+      "seasonUsd": 387.596899224806,
+      "seasonPerAcre": 2500,
+      "priceShare": 0.0155009920634921,
+      "returnMultiple": 64.512
+    }
+  },
+  {
+    "input": {
+      "crop": "seed",
+      "irrigation": "furrow",
+      "acres": 20,
+      "stage": "potato-1",
+      "plan": "monthly"
+    },
+    "expected": {
+      "price": 84,
+      "baseline": 4,
+      "potential": 10,
+      "gap": 6,
+      "stageShare": 0.35,
+      "deliveryShare": 0.4,
+      "months": 4.5,
+      "extraPerAcre": 0.84,
+      "extraTonnes": 16.8,
+      "revenue": 1411200,
+      "revenueUsd": 10939.5348837209,
+      "revenuePerAcre": 70560,
+      "rate": 200,
+      "seasonPrice": 18000,
+      "seasonUsd": 139.53488372093,
+      "seasonPerAcre": 900,
+      "priceShare": 0.0127551020408163,
+      "returnMultiple": 78.4
+    }
+  },
+  {
+    "input": {
+      "crop": "seed",
+      "irrigation": "furrow",
+      "acres": 20,
+      "stage": "potato-1",
+      "plan": "fortnightly"
+    },
+    "expected": {
+      "price": 84,
+      "baseline": 4,
+      "potential": 10,
+      "gap": 6,
+      "stageShare": 0.35,
+      "deliveryShare": 0.6,
+      "months": 4.5,
+      "extraPerAcre": 1.26,
+      "extraTonnes": 25.2,
+      "revenue": 2116800,
+      "revenueUsd": 16409.3023255814,
+      "revenuePerAcre": 105840,
+      "rate": 350,
+      "seasonPrice": 31500,
+      "seasonUsd": 244.186046511628,
+      "seasonPerAcre": 1575,
+      "priceShare": 0.0148809523809524,
+      "returnMultiple": 67.2
+    }
+  },
+  {
+    "input": {
+      "crop": "seed",
+      "irrigation": "furrow",
+      "acres": 20,
+      "stage": "potato-1",
+      "plan": "weekly"
+    },
+    "expected": {
+      "price": 84,
+      "baseline": 4,
+      "potential": 10,
+      "gap": 6,
+      "stageShare": 0.35,
+      "deliveryShare": 0.8,
+      "months": 4.5,
+      "extraPerAcre": 1.68,
+      "extraTonnes": 33.6,
+      "revenue": 2822400,
+      "revenueUsd": 21879.0697674419,
+      "revenuePerAcre": 141120,
+      "rate": 500,
+      "seasonPrice": 45000,
+      "seasonUsd": 348.837209302326,
+      "seasonPerAcre": 2250,
+      "priceShare": 0.0159438775510204,
+      "returnMultiple": 62.72
+    }
+  },
+  {
+    "input": {
+      "crop": "seed",
+      "irrigation": "furrow",
+      "acres": 20,
+      "stage": "potato-2",
+      "plan": "monthly"
+    },
+    "expected": {
+      "price": 84,
+      "baseline": 4,
+      "potential": 10,
+      "gap": 6,
+      "stageShare": 0.3,
+      "deliveryShare": 0.4,
+      "months": 4,
+      "extraPerAcre": 0.72,
+      "extraTonnes": 14.4,
+      "revenue": 1209600,
+      "revenueUsd": 9376.74418604651,
+      "revenuePerAcre": 60480,
+      "rate": 200,
+      "seasonPrice": 16000,
+      "seasonUsd": 124.031007751938,
+      "seasonPerAcre": 800,
+      "priceShare": 0.0132275132275132,
+      "returnMultiple": 75.6
+    }
+  },
+  {
+    "input": {
+      "crop": "seed",
+      "irrigation": "furrow",
+      "acres": 20,
+      "stage": "potato-2",
+      "plan": "fortnightly"
+    },
+    "expected": {
+      "price": 84,
+      "baseline": 4,
+      "potential": 10,
+      "gap": 6,
+      "stageShare": 0.3,
+      "deliveryShare": 0.6,
+      "months": 4,
+      "extraPerAcre": 1.08,
+      "extraTonnes": 21.6,
+      "revenue": 1814400,
+      "revenueUsd": 14065.1162790698,
+      "revenuePerAcre": 90720,
+      "rate": 350,
+      "seasonPrice": 28000,
+      "seasonUsd": 217.054263565891,
+      "seasonPerAcre": 1400,
+      "priceShare": 0.0154320987654321,
+      "returnMultiple": 64.8
+    }
+  },
+  {
+    "input": {
+      "crop": "seed",
+      "irrigation": "furrow",
+      "acres": 20,
+      "stage": "potato-2",
+      "plan": "weekly"
+    },
+    "expected": {
+      "price": 84,
+      "baseline": 4,
+      "potential": 10,
+      "gap": 6,
+      "stageShare": 0.3,
+      "deliveryShare": 0.8,
+      "months": 4,
+      "extraPerAcre": 1.44,
+      "extraTonnes": 28.8,
+      "revenue": 2419200,
+      "revenueUsd": 18753.488372093,
+      "revenuePerAcre": 120960,
+      "rate": 500,
+      "seasonPrice": 40000,
+      "seasonUsd": 310.077519379845,
+      "seasonPerAcre": 2000,
+      "priceShare": 0.0165343915343915,
+      "returnMultiple": 60.48
+    }
+  },
+  {
+    "input": {
+      "crop": "seed",
+      "irrigation": "furrow",
+      "acres": 20,
+      "stage": "potato-3",
+      "plan": "monthly"
+    },
+    "expected": {
+      "price": 84,
+      "baseline": 4,
+      "potential": 10,
+      "gap": 6,
+      "stageShare": 0.25,
+      "deliveryShare": 0.4,
+      "months": 3,
+      "extraPerAcre": 0.6,
+      "extraTonnes": 12,
+      "revenue": 1008000,
+      "revenueUsd": 7813.95348837209,
+      "revenuePerAcre": 50400,
+      "rate": 200,
+      "seasonPrice": 15000,
+      "seasonUsd": 116.279069767442,
+      "seasonPerAcre": 750,
+      "priceShare": 0.0148809523809524,
+      "returnMultiple": 67.2
+    }
+  },
+  {
+    "input": {
+      "crop": "seed",
+      "irrigation": "furrow",
+      "acres": 20,
+      "stage": "potato-3",
+      "plan": "fortnightly"
+    },
+    "expected": {
+      "price": 84,
+      "baseline": 4,
+      "potential": 10,
+      "gap": 6,
+      "stageShare": 0.25,
+      "deliveryShare": 0.6,
+      "months": 3,
+      "extraPerAcre": 0.9,
+      "extraTonnes": 18,
+      "revenue": 1512000,
+      "revenueUsd": 11720.9302325581,
+      "revenuePerAcre": 75600,
+      "rate": 350,
+      "seasonPrice": 21000,
+      "seasonUsd": 162.790697674419,
+      "seasonPerAcre": 1050,
+      "priceShare": 0.0138888888888889,
+      "returnMultiple": 72
+    }
+  },
+  {
+    "input": {
+      "crop": "seed",
+      "irrigation": "furrow",
+      "acres": 20,
+      "stage": "potato-3",
+      "plan": "weekly"
+    },
+    "expected": {
+      "price": 84,
+      "baseline": 4,
+      "potential": 10,
+      "gap": 6,
+      "stageShare": 0.25,
+      "deliveryShare": 0.8,
+      "months": 3,
+      "extraPerAcre": 1.2,
+      "extraTonnes": 24,
+      "revenue": 2016000,
+      "revenueUsd": 15627.9069767442,
+      "revenuePerAcre": 100800,
+      "rate": 500,
+      "seasonPrice": 30000,
+      "seasonUsd": 232.558139534884,
+      "seasonPerAcre": 1500,
+      "priceShare": 0.0148809523809524,
+      "returnMultiple": 67.2
+    }
+  },
+  {
+    "input": {
+      "crop": "seed",
+      "irrigation": "furrow",
+      "acres": 20,
+      "stage": "potato-4",
+      "plan": "monthly"
+    },
+    "expected": {
+      "price": 84,
+      "baseline": 4,
+      "potential": 10,
+      "gap": 6,
+      "stageShare": 0.12,
+      "deliveryShare": 0.4,
+      "months": 2,
+      "extraPerAcre": 0.288,
+      "extraTonnes": 5.76,
+      "revenue": 483840,
+      "revenueUsd": 3750.6976744186,
+      "revenuePerAcre": 24192,
+      "rate": 200,
+      "seasonPrice": 15000,
+      "seasonUsd": 116.279069767442,
+      "seasonPerAcre": 750,
+      "priceShare": 0.0310019841269841,
+      "returnMultiple": 32.256
+    }
+  },
+  {
+    "input": {
+      "crop": "seed",
+      "irrigation": "furrow",
+      "acres": 20,
+      "stage": "potato-4",
+      "plan": "fortnightly"
+    },
+    "expected": {
+      "price": 84,
+      "baseline": 4,
+      "potential": 10,
+      "gap": 6,
+      "stageShare": 0.12,
+      "deliveryShare": 0.6,
+      "months": 2,
+      "extraPerAcre": 0.432,
+      "extraTonnes": 8.64,
+      "revenue": 725760,
+      "revenueUsd": 5626.04651162791,
+      "revenuePerAcre": 36288,
+      "rate": 350,
+      "seasonPrice": 15000,
+      "seasonUsd": 116.279069767442,
+      "seasonPerAcre": 750,
+      "priceShare": 0.0206679894179894,
+      "returnMultiple": 48.384
+    }
+  },
+  {
+    "input": {
+      "crop": "seed",
+      "irrigation": "furrow",
+      "acres": 20,
+      "stage": "potato-4",
+      "plan": "weekly"
+    },
+    "expected": {
+      "price": 84,
+      "baseline": 4,
+      "potential": 10,
+      "gap": 6,
+      "stageShare": 0.12,
+      "deliveryShare": 0.8,
+      "months": 2,
+      "extraPerAcre": 0.576,
+      "extraTonnes": 11.52,
+      "revenue": 967680,
+      "revenueUsd": 7501.39534883721,
+      "revenuePerAcre": 48384,
+      "rate": 500,
+      "seasonPrice": 20000,
+      "seasonUsd": 155.038759689922,
+      "seasonPerAcre": 1000,
+      "priceShare": 0.0206679894179894,
+      "returnMultiple": 48.384
+    }
+  },
+  {
+    "input": {
+      "crop": "seed",
+      "irrigation": "furrow",
+      "acres": 20,
+      "stage": "potato-5",
+      "plan": "monthly"
+    },
+    "expected": {
+      "price": 84,
+      "baseline": 4,
+      "potential": 10,
+      "gap": 6,
+      "stageShare": 0.05,
+      "deliveryShare": 0.4,
+      "months": 1,
+      "extraPerAcre": 0.12,
+      "extraTonnes": 2.4,
+      "revenue": 201600,
+      "revenueUsd": 1562.79069767442,
+      "revenuePerAcre": 10080,
+      "rate": 200,
+      "seasonPrice": 15000,
+      "seasonUsd": 116.279069767442,
+      "seasonPerAcre": 750,
+      "priceShare": 0.0744047619047619,
+      "returnMultiple": 13.44
+    }
+  },
+  {
+    "input": {
+      "crop": "seed",
+      "irrigation": "furrow",
+      "acres": 20,
+      "stage": "potato-5",
+      "plan": "fortnightly"
+    },
+    "expected": {
+      "price": 84,
+      "baseline": 4,
+      "potential": 10,
+      "gap": 6,
+      "stageShare": 0.05,
+      "deliveryShare": 0.6,
+      "months": 1,
+      "extraPerAcre": 0.18,
+      "extraTonnes": 3.6,
+      "revenue": 302400,
+      "revenueUsd": 2344.18604651163,
+      "revenuePerAcre": 15120,
+      "rate": 350,
+      "seasonPrice": 15000,
+      "seasonUsd": 116.279069767442,
+      "seasonPerAcre": 750,
+      "priceShare": 0.0496031746031746,
+      "returnMultiple": 20.16
+    }
+  },
+  {
+    "input": {
+      "crop": "seed",
+      "irrigation": "furrow",
+      "acres": 20,
+      "stage": "potato-5",
+      "plan": "weekly"
+    },
+    "expected": {
+      "price": 84,
+      "baseline": 4,
+      "potential": 10,
+      "gap": 6,
+      "stageShare": 0.05,
+      "deliveryShare": 0.8,
+      "months": 1,
+      "extraPerAcre": 0.24,
+      "extraTonnes": 4.8,
+      "revenue": 403200,
+      "revenueUsd": 3125.58139534884,
+      "revenuePerAcre": 20160,
+      "rate": 500,
+      "seasonPrice": 15000,
+      "seasonUsd": 116.279069767442,
+      "seasonPerAcre": 750,
+      "priceShare": 0.0372023809523809,
+      "returnMultiple": 26.88
+    }
+  },
+  {
+    "input": {
+      "crop": "seed",
+      "irrigation": "drip",
+      "acres": 20,
+      "stage": "potato-0",
+      "plan": "monthly"
+    },
+    "expected": {
+      "price": 84,
+      "baseline": 4.2,
+      "potential": 11,
+      "gap": 6.8,
+      "stageShare": 0.4,
+      "deliveryShare": 0.4,
+      "months": 5,
+      "extraPerAcre": 1.088,
+      "extraTonnes": 21.76,
+      "revenue": 1827840,
+      "revenueUsd": 14169.3023255814,
+      "revenuePerAcre": 91392,
+      "rate": 200,
+      "seasonPrice": 20000,
+      "seasonUsd": 155.038759689922,
+      "seasonPerAcre": 1000,
+      "priceShare": 0.0109418767507003,
+      "returnMultiple": 91.392
+    }
+  },
+  {
+    "input": {
+      "crop": "seed",
+      "irrigation": "drip",
+      "acres": 20,
+      "stage": "potato-0",
+      "plan": "fortnightly"
+    },
+    "expected": {
+      "price": 84,
+      "baseline": 4.2,
+      "potential": 11,
+      "gap": 6.8,
+      "stageShare": 0.4,
+      "deliveryShare": 0.6,
+      "months": 5,
+      "extraPerAcre": 1.632,
+      "extraTonnes": 32.64,
+      "revenue": 2741760,
+      "revenueUsd": 21253.9534883721,
+      "revenuePerAcre": 137088,
+      "rate": 350,
+      "seasonPrice": 35000,
+      "seasonUsd": 271.317829457364,
+      "seasonPerAcre": 1750,
+      "priceShare": 0.012765522875817,
+      "returnMultiple": 78.336
+    }
+  },
+  {
+    "input": {
+      "crop": "seed",
+      "irrigation": "drip",
+      "acres": 20,
+      "stage": "potato-0",
+      "plan": "weekly"
+    },
+    "expected": {
+      "price": 84,
+      "baseline": 4.2,
+      "potential": 11,
+      "gap": 6.8,
+      "stageShare": 0.4,
+      "deliveryShare": 0.8,
+      "months": 5,
+      "extraPerAcre": 2.176,
+      "extraTonnes": 43.52,
+      "revenue": 3655680,
+      "revenueUsd": 28338.6046511628,
+      "revenuePerAcre": 182784,
+      "rate": 500,
+      "seasonPrice": 50000,
+      "seasonUsd": 387.596899224806,
+      "seasonPerAcre": 2500,
+      "priceShare": 0.0136773459383754,
+      "returnMultiple": 73.1136
+    }
+  },
+  {
+    "input": {
+      "crop": "seed",
+      "irrigation": "drip",
+      "acres": 20,
+      "stage": "potato-1",
+      "plan": "monthly"
+    },
+    "expected": {
+      "price": 84,
+      "baseline": 4.2,
+      "potential": 11,
+      "gap": 6.8,
+      "stageShare": 0.35,
+      "deliveryShare": 0.4,
+      "months": 4.5,
+      "extraPerAcre": 0.952,
+      "extraTonnes": 19.04,
+      "revenue": 1599360,
+      "revenueUsd": 12398.1395348837,
+      "revenuePerAcre": 79968,
+      "rate": 200,
+      "seasonPrice": 18000,
+      "seasonUsd": 139.53488372093,
+      "seasonPerAcre": 900,
+      "priceShare": 0.0112545018007203,
+      "returnMultiple": 88.8533333333333
+    }
+  },
+  {
+    "input": {
+      "crop": "seed",
+      "irrigation": "drip",
+      "acres": 20,
+      "stage": "potato-1",
+      "plan": "fortnightly"
+    },
+    "expected": {
+      "price": 84,
+      "baseline": 4.2,
+      "potential": 11,
+      "gap": 6.8,
+      "stageShare": 0.35,
+      "deliveryShare": 0.6,
+      "months": 4.5,
+      "extraPerAcre": 1.428,
+      "extraTonnes": 28.56,
+      "revenue": 2399040,
+      "revenueUsd": 18597.2093023256,
+      "revenuePerAcre": 119952,
+      "rate": 350,
+      "seasonPrice": 31500,
+      "seasonUsd": 244.186046511628,
+      "seasonPerAcre": 1575,
+      "priceShare": 0.0131302521008403,
+      "returnMultiple": 76.16
+    }
+  },
+  {
+    "input": {
+      "crop": "seed",
+      "irrigation": "drip",
+      "acres": 20,
+      "stage": "potato-1",
+      "plan": "weekly"
+    },
+    "expected": {
+      "price": 84,
+      "baseline": 4.2,
+      "potential": 11,
+      "gap": 6.8,
+      "stageShare": 0.35,
+      "deliveryShare": 0.8,
+      "months": 4.5,
+      "extraPerAcre": 1.904,
+      "extraTonnes": 38.08,
+      "revenue": 3198720,
+      "revenueUsd": 24796.2790697674,
+      "revenuePerAcre": 159936,
+      "rate": 500,
+      "seasonPrice": 45000,
+      "seasonUsd": 348.837209302326,
+      "seasonPerAcre": 2250,
+      "priceShare": 0.0140681272509004,
+      "returnMultiple": 71.0826666666667
+    }
+  },
+  {
+    "input": {
+      "crop": "seed",
+      "irrigation": "drip",
+      "acres": 20,
+      "stage": "potato-2",
+      "plan": "monthly"
+    },
+    "expected": {
+      "price": 84,
+      "baseline": 4.2,
+      "potential": 11,
+      "gap": 6.8,
+      "stageShare": 0.3,
+      "deliveryShare": 0.4,
+      "months": 4,
+      "extraPerAcre": 0.816,
+      "extraTonnes": 16.32,
+      "revenue": 1370880,
+      "revenueUsd": 10626.976744186,
+      "revenuePerAcre": 68544,
+      "rate": 200,
+      "seasonPrice": 16000,
+      "seasonUsd": 124.031007751938,
+      "seasonPerAcre": 800,
+      "priceShare": 0.011671335200747,
+      "returnMultiple": 85.68
+    }
+  },
+  {
+    "input": {
+      "crop": "seed",
+      "irrigation": "drip",
+      "acres": 20,
+      "stage": "potato-2",
+      "plan": "fortnightly"
+    },
+    "expected": {
+      "price": 84,
+      "baseline": 4.2,
+      "potential": 11,
+      "gap": 6.8,
+      "stageShare": 0.3,
+      "deliveryShare": 0.6,
+      "months": 4,
+      "extraPerAcre": 1.224,
+      "extraTonnes": 24.48,
+      "revenue": 2056320,
+      "revenueUsd": 15940.4651162791,
+      "revenuePerAcre": 102816,
+      "rate": 350,
+      "seasonPrice": 28000,
+      "seasonUsd": 217.054263565891,
+      "seasonPerAcre": 1400,
+      "priceShare": 0.0136165577342048,
+      "returnMultiple": 73.44
+    }
+  },
+  {
+    "input": {
+      "crop": "seed",
+      "irrigation": "drip",
+      "acres": 20,
+      "stage": "potato-2",
+      "plan": "weekly"
+    },
+    "expected": {
+      "price": 84,
+      "baseline": 4.2,
+      "potential": 11,
+      "gap": 6.8,
+      "stageShare": 0.3,
+      "deliveryShare": 0.8,
+      "months": 4,
+      "extraPerAcre": 1.632,
+      "extraTonnes": 32.64,
+      "revenue": 2741760,
+      "revenueUsd": 21253.9534883721,
+      "revenuePerAcre": 137088,
+      "rate": 500,
+      "seasonPrice": 40000,
+      "seasonUsd": 310.077519379845,
+      "seasonPerAcre": 2000,
+      "priceShare": 0.0145891690009337,
+      "returnMultiple": 68.544
+    }
+  },
+  {
+    "input": {
+      "crop": "seed",
+      "irrigation": "drip",
+      "acres": 20,
+      "stage": "potato-3",
+      "plan": "monthly"
+    },
+    "expected": {
+      "price": 84,
+      "baseline": 4.2,
+      "potential": 11,
+      "gap": 6.8,
+      "stageShare": 0.25,
+      "deliveryShare": 0.4,
+      "months": 3,
+      "extraPerAcre": 0.68,
+      "extraTonnes": 13.6,
+      "revenue": 1142400,
+      "revenueUsd": 8855.81395348837,
+      "revenuePerAcre": 57120,
+      "rate": 200,
+      "seasonPrice": 15000,
+      "seasonUsd": 116.279069767442,
+      "seasonPerAcre": 750,
+      "priceShare": 0.0131302521008403,
+      "returnMultiple": 76.16
+    }
+  },
+  {
+    "input": {
+      "crop": "seed",
+      "irrigation": "drip",
+      "acres": 20,
+      "stage": "potato-3",
+      "plan": "fortnightly"
+    },
+    "expected": {
+      "price": 84,
+      "baseline": 4.2,
+      "potential": 11,
+      "gap": 6.8,
+      "stageShare": 0.25,
+      "deliveryShare": 0.6,
+      "months": 3,
+      "extraPerAcre": 1.02,
+      "extraTonnes": 20.4,
+      "revenue": 1713600,
+      "revenueUsd": 13283.7209302326,
+      "revenuePerAcre": 85680,
+      "rate": 350,
+      "seasonPrice": 21000,
+      "seasonUsd": 162.790697674419,
+      "seasonPerAcre": 1050,
+      "priceShare": 0.0122549019607843,
+      "returnMultiple": 81.6
+    }
+  },
+  {
+    "input": {
+      "crop": "seed",
+      "irrigation": "drip",
+      "acres": 20,
+      "stage": "potato-3",
+      "plan": "weekly"
+    },
+    "expected": {
+      "price": 84,
+      "baseline": 4.2,
+      "potential": 11,
+      "gap": 6.8,
+      "stageShare": 0.25,
+      "deliveryShare": 0.8,
+      "months": 3,
+      "extraPerAcre": 1.36,
+      "extraTonnes": 27.2,
+      "revenue": 2284800,
+      "revenueUsd": 17711.6279069767,
+      "revenuePerAcre": 114240,
+      "rate": 500,
+      "seasonPrice": 30000,
+      "seasonUsd": 232.558139534884,
+      "seasonPerAcre": 1500,
+      "priceShare": 0.0131302521008403,
+      "returnMultiple": 76.16
+    }
+  },
+  {
+    "input": {
+      "crop": "seed",
+      "irrigation": "drip",
+      "acres": 20,
+      "stage": "potato-4",
+      "plan": "monthly"
+    },
+    "expected": {
+      "price": 84,
+      "baseline": 4.2,
+      "potential": 11,
+      "gap": 6.8,
+      "stageShare": 0.12,
+      "deliveryShare": 0.4,
+      "months": 2,
+      "extraPerAcre": 0.3264,
+      "extraTonnes": 6.528,
+      "revenue": 548352,
+      "revenueUsd": 4250.79069767442,
+      "revenuePerAcre": 27417.6,
+      "rate": 200,
+      "seasonPrice": 15000,
+      "seasonUsd": 116.279069767442,
+      "seasonPerAcre": 750,
+      "priceShare": 0.0273546918767507,
+      "returnMultiple": 36.5568
+    }
+  },
+  {
+    "input": {
+      "crop": "seed",
+      "irrigation": "drip",
+      "acres": 20,
+      "stage": "potato-4",
+      "plan": "fortnightly"
+    },
+    "expected": {
+      "price": 84,
+      "baseline": 4.2,
+      "potential": 11,
+      "gap": 6.8,
+      "stageShare": 0.12,
+      "deliveryShare": 0.6,
+      "months": 2,
+      "extraPerAcre": 0.4896,
+      "extraTonnes": 9.792,
+      "revenue": 822528,
+      "revenueUsd": 6376.18604651163,
+      "revenuePerAcre": 41126.4,
+      "rate": 350,
+      "seasonPrice": 15000,
+      "seasonUsd": 116.279069767442,
+      "seasonPerAcre": 750,
+      "priceShare": 0.0182364612511671,
+      "returnMultiple": 54.8352
+    }
+  },
+  {
+    "input": {
+      "crop": "seed",
+      "irrigation": "drip",
+      "acres": 20,
+      "stage": "potato-4",
+      "plan": "weekly"
+    },
+    "expected": {
+      "price": 84,
+      "baseline": 4.2,
+      "potential": 11,
+      "gap": 6.8,
+      "stageShare": 0.12,
+      "deliveryShare": 0.8,
+      "months": 2,
+      "extraPerAcre": 0.6528,
+      "extraTonnes": 13.056,
+      "revenue": 1096704,
+      "revenueUsd": 8501.58139534884,
+      "revenuePerAcre": 54835.2,
+      "rate": 500,
+      "seasonPrice": 20000,
+      "seasonUsd": 155.038759689922,
+      "seasonPerAcre": 1000,
+      "priceShare": 0.0182364612511671,
+      "returnMultiple": 54.8352
+    }
+  },
+  {
+    "input": {
+      "crop": "seed",
+      "irrigation": "drip",
+      "acres": 20,
+      "stage": "potato-5",
+      "plan": "monthly"
+    },
+    "expected": {
+      "price": 84,
+      "baseline": 4.2,
+      "potential": 11,
+      "gap": 6.8,
+      "stageShare": 0.05,
+      "deliveryShare": 0.4,
+      "months": 1,
+      "extraPerAcre": 0.136,
+      "extraTonnes": 2.72,
+      "revenue": 228480,
+      "revenueUsd": 1771.16279069767,
+      "revenuePerAcre": 11424,
+      "rate": 200,
+      "seasonPrice": 15000,
+      "seasonUsd": 116.279069767442,
+      "seasonPerAcre": 750,
+      "priceShare": 0.0656512605042017,
+      "returnMultiple": 15.232
+    }
+  },
+  {
+    "input": {
+      "crop": "seed",
+      "irrigation": "drip",
+      "acres": 20,
+      "stage": "potato-5",
+      "plan": "fortnightly"
+    },
+    "expected": {
+      "price": 84,
+      "baseline": 4.2,
+      "potential": 11,
+      "gap": 6.8,
+      "stageShare": 0.05,
+      "deliveryShare": 0.6,
+      "months": 1,
+      "extraPerAcre": 0.204,
+      "extraTonnes": 4.08,
+      "revenue": 342720,
+      "revenueUsd": 2656.74418604651,
+      "revenuePerAcre": 17136,
+      "rate": 350,
+      "seasonPrice": 15000,
+      "seasonUsd": 116.279069767442,
+      "seasonPerAcre": 750,
+      "priceShare": 0.0437675070028011,
+      "returnMultiple": 22.848
+    }
+  },
+  {
+    "input": {
+      "crop": "seed",
+      "irrigation": "drip",
+      "acres": 20,
+      "stage": "potato-5",
+      "plan": "weekly"
+    },
+    "expected": {
+      "price": 84,
+      "baseline": 4.2,
+      "potential": 11,
+      "gap": 6.8,
+      "stageShare": 0.05,
+      "deliveryShare": 0.8,
+      "months": 1,
+      "extraPerAcre": 0.272,
+      "extraTonnes": 5.44,
+      "revenue": 456960,
+      "revenueUsd": 3542.32558139535,
+      "revenuePerAcre": 22848,
+      "rate": 500,
+      "seasonPrice": 15000,
+      "seasonUsd": 116.279069767442,
+      "seasonPerAcre": 750,
+      "priceShare": 0.0328256302521008,
+      "returnMultiple": 30.464
+    }
+  },
+  {
+    "input": {
+      "crop": "onion",
+      "irrigation": "rain",
+      "acres": 20,
+      "stage": "onion-7",
+      "plan": "monthly"
+    },
+    "expected": {
+      "price": 50,
+      "baseline": 5.1,
+      "potential": 12,
+      "gap": 6.9,
+      "stageShare": 0.4,
+      "deliveryShare": 0.4,
+      "months": 5,
+      "extraPerAcre": 1.104,
+      "extraTonnes": 22.08,
+      "revenue": 1104000,
+      "revenueUsd": 8558.13953488372,
+      "revenuePerAcre": 55200,
+      "rate": 200,
+      "seasonPrice": 20000,
+      "seasonUsd": 155.038759689922,
+      "seasonPerAcre": 1000,
+      "priceShare": 0.0181159420289855,
+      "returnMultiple": 55.2
+    }
+  },
+  {
+    "input": {
+      "crop": "onion",
+      "irrigation": "rain",
+      "acres": 20,
+      "stage": "onion-7",
+      "plan": "fortnightly"
+    },
+    "expected": {
+      "price": 50,
+      "baseline": 5.1,
+      "potential": 12,
+      "gap": 6.9,
+      "stageShare": 0.4,
+      "deliveryShare": 0.6,
+      "months": 5,
+      "extraPerAcre": 1.656,
+      "extraTonnes": 33.12,
+      "revenue": 1656000,
+      "revenueUsd": 12837.2093023256,
+      "revenuePerAcre": 82800,
+      "rate": 350,
+      "seasonPrice": 35000,
+      "seasonUsd": 271.317829457364,
+      "seasonPerAcre": 1750,
+      "priceShare": 0.0211352657004831,
+      "returnMultiple": 47.3142857142857
+    }
+  },
+  {
+    "input": {
+      "crop": "onion",
+      "irrigation": "rain",
+      "acres": 20,
+      "stage": "onion-7",
+      "plan": "weekly"
+    },
+    "expected": {
+      "price": 50,
+      "baseline": 5.1,
+      "potential": 12,
+      "gap": 6.9,
+      "stageShare": 0.4,
+      "deliveryShare": 0.8,
+      "months": 5,
+      "extraPerAcre": 2.208,
+      "extraTonnes": 44.16,
+      "revenue": 2208000,
+      "revenueUsd": 17116.2790697674,
+      "revenuePerAcre": 110400,
+      "rate": 500,
+      "seasonPrice": 50000,
+      "seasonUsd": 387.596899224806,
+      "seasonPerAcre": 2500,
+      "priceShare": 0.0226449275362319,
+      "returnMultiple": 44.16
+    }
+  },
+  {
+    "input": {
+      "crop": "onion",
+      "irrigation": "rain",
+      "acres": 20,
+      "stage": "onion-8",
+      "plan": "monthly"
+    },
+    "expected": {
+      "price": 50,
+      "baseline": 5.1,
+      "potential": 12,
+      "gap": 6.9,
+      "stageShare": 0.3,
+      "deliveryShare": 0.4,
+      "months": 4,
+      "extraPerAcre": 0.828,
+      "extraTonnes": 16.56,
+      "revenue": 828000,
+      "revenueUsd": 6418.60465116279,
+      "revenuePerAcre": 41400,
+      "rate": 200,
+      "seasonPrice": 16000,
+      "seasonUsd": 124.031007751938,
+      "seasonPerAcre": 800,
+      "priceShare": 0.0193236714975845,
+      "returnMultiple": 51.75
+    }
+  },
+  {
+    "input": {
+      "crop": "onion",
+      "irrigation": "rain",
+      "acres": 20,
+      "stage": "onion-8",
+      "plan": "fortnightly"
+    },
+    "expected": {
+      "price": 50,
+      "baseline": 5.1,
+      "potential": 12,
+      "gap": 6.9,
+      "stageShare": 0.3,
+      "deliveryShare": 0.6,
+      "months": 4,
+      "extraPerAcre": 1.242,
+      "extraTonnes": 24.84,
+      "revenue": 1242000,
+      "revenueUsd": 9627.90697674418,
+      "revenuePerAcre": 62100,
+      "rate": 350,
+      "seasonPrice": 28000,
+      "seasonUsd": 217.054263565891,
+      "seasonPerAcre": 1400,
+      "priceShare": 0.0225442834138486,
+      "returnMultiple": 44.3571428571429
+    }
+  },
+  {
+    "input": {
+      "crop": "onion",
+      "irrigation": "rain",
+      "acres": 20,
+      "stage": "onion-8",
+      "plan": "weekly"
+    },
+    "expected": {
+      "price": 50,
+      "baseline": 5.1,
+      "potential": 12,
+      "gap": 6.9,
+      "stageShare": 0.3,
+      "deliveryShare": 0.8,
+      "months": 4,
+      "extraPerAcre": 1.656,
+      "extraTonnes": 33.12,
+      "revenue": 1656000,
+      "revenueUsd": 12837.2093023256,
+      "revenuePerAcre": 82800,
+      "rate": 500,
+      "seasonPrice": 40000,
+      "seasonUsd": 310.077519379845,
+      "seasonPerAcre": 2000,
+      "priceShare": 0.0241545893719807,
+      "returnMultiple": 41.4
+    }
+  },
+  {
+    "input": {
+      "crop": "onion",
+      "irrigation": "rain",
+      "acres": 20,
+      "stage": "onion-9",
+      "plan": "monthly"
+    },
+    "expected": {
+      "price": 50,
+      "baseline": 5.1,
+      "potential": 12,
+      "gap": 6.9,
+      "stageShare": 0.25,
+      "deliveryShare": 0.4,
+      "months": 3.5,
+      "extraPerAcre": 0.69,
+      "extraTonnes": 13.8,
+      "revenue": 690000,
+      "revenueUsd": 5348.83720930233,
+      "revenuePerAcre": 34500,
+      "rate": 200,
+      "seasonPrice": 15000,
+      "seasonUsd": 116.279069767442,
+      "seasonPerAcre": 750,
+      "priceShare": 0.0217391304347826,
+      "returnMultiple": 46
+    }
+  },
+  {
+    "input": {
+      "crop": "onion",
+      "irrigation": "rain",
+      "acres": 20,
+      "stage": "onion-9",
+      "plan": "fortnightly"
+    },
+    "expected": {
+      "price": 50,
+      "baseline": 5.1,
+      "potential": 12,
+      "gap": 6.9,
+      "stageShare": 0.25,
+      "deliveryShare": 0.6,
+      "months": 3.5,
+      "extraPerAcre": 1.035,
+      "extraTonnes": 20.7,
+      "revenue": 1035000,
+      "revenueUsd": 8023.25581395349,
+      "revenuePerAcre": 51750,
+      "rate": 350,
+      "seasonPrice": 24500,
+      "seasonUsd": 189.922480620155,
+      "seasonPerAcre": 1225,
+      "priceShare": 0.0236714975845411,
+      "returnMultiple": 42.2448979591837
+    }
+  },
+  {
+    "input": {
+      "crop": "onion",
+      "irrigation": "rain",
+      "acres": 20,
+      "stage": "onion-9",
+      "plan": "weekly"
+    },
+    "expected": {
+      "price": 50,
+      "baseline": 5.1,
+      "potential": 12,
+      "gap": 6.9,
+      "stageShare": 0.25,
+      "deliveryShare": 0.8,
+      "months": 3.5,
+      "extraPerAcre": 1.38,
+      "extraTonnes": 27.6,
+      "revenue": 1380000,
+      "revenueUsd": 10697.6744186047,
+      "revenuePerAcre": 69000,
+      "rate": 500,
+      "seasonPrice": 35000,
+      "seasonUsd": 271.317829457364,
+      "seasonPerAcre": 1750,
+      "priceShare": 0.0253623188405797,
+      "returnMultiple": 39.4285714285714
+    }
+  },
+  {
+    "input": {
+      "crop": "onion",
+      "irrigation": "rain",
+      "acres": 20,
+      "stage": "onion-10",
+      "plan": "monthly"
+    },
+    "expected": {
+      "price": 50,
+      "baseline": 5.1,
+      "potential": 12,
+      "gap": 6.9,
+      "stageShare": 0.18,
+      "deliveryShare": 0.4,
+      "months": 2.5,
+      "extraPerAcre": 0.4968,
+      "extraTonnes": 9.936,
+      "revenue": 496800,
+      "revenueUsd": 3851.16279069767,
+      "revenuePerAcre": 24840,
+      "rate": 200,
+      "seasonPrice": 15000,
+      "seasonUsd": 116.279069767442,
+      "seasonPerAcre": 750,
+      "priceShare": 0.0301932367149758,
+      "returnMultiple": 33.12
+    }
+  },
+  {
+    "input": {
+      "crop": "onion",
+      "irrigation": "rain",
+      "acres": 20,
+      "stage": "onion-10",
+      "plan": "fortnightly"
+    },
+    "expected": {
+      "price": 50,
+      "baseline": 5.1,
+      "potential": 12,
+      "gap": 6.9,
+      "stageShare": 0.18,
+      "deliveryShare": 0.6,
+      "months": 2.5,
+      "extraPerAcre": 0.7452,
+      "extraTonnes": 14.904,
+      "revenue": 745200,
+      "revenueUsd": 5776.74418604651,
+      "revenuePerAcre": 37260,
+      "rate": 350,
+      "seasonPrice": 17500,
+      "seasonUsd": 135.658914728682,
+      "seasonPerAcre": 875,
+      "priceShare": 0.0234836285560923,
+      "returnMultiple": 42.5828571428571
+    }
+  },
+  {
+    "input": {
+      "crop": "onion",
+      "irrigation": "rain",
+      "acres": 20,
+      "stage": "onion-10",
+      "plan": "weekly"
+    },
+    "expected": {
+      "price": 50,
+      "baseline": 5.1,
+      "potential": 12,
+      "gap": 6.9,
+      "stageShare": 0.18,
+      "deliveryShare": 0.8,
+      "months": 2.5,
+      "extraPerAcre": 0.9936,
+      "extraTonnes": 19.872,
+      "revenue": 993600,
+      "revenueUsd": 7702.32558139535,
+      "revenuePerAcre": 49680,
+      "rate": 500,
+      "seasonPrice": 25000,
+      "seasonUsd": 193.798449612403,
+      "seasonPerAcre": 1250,
+      "priceShare": 0.0251610305958132,
+      "returnMultiple": 39.744
+    }
+  },
+  {
+    "input": {
+      "crop": "onion",
+      "irrigation": "rain",
+      "acres": 20,
+      "stage": "onion-11",
+      "plan": "monthly"
+    },
+    "expected": {
+      "price": 50,
+      "baseline": 5.1,
+      "potential": 12,
+      "gap": 6.9,
+      "stageShare": 0.12,
+      "deliveryShare": 0.4,
+      "months": 1.5,
+      "extraPerAcre": 0.3312,
+      "extraTonnes": 6.624,
+      "revenue": 331200,
+      "revenueUsd": 2567.44186046512,
+      "revenuePerAcre": 16560,
+      "rate": 200,
+      "seasonPrice": 15000,
+      "seasonUsd": 116.279069767442,
+      "seasonPerAcre": 750,
+      "priceShare": 0.0452898550724638,
+      "returnMultiple": 22.08
+    }
+  },
+  {
+    "input": {
+      "crop": "onion",
+      "irrigation": "rain",
+      "acres": 20,
+      "stage": "onion-11",
+      "plan": "fortnightly"
+    },
+    "expected": {
+      "price": 50,
+      "baseline": 5.1,
+      "potential": 12,
+      "gap": 6.9,
+      "stageShare": 0.12,
+      "deliveryShare": 0.6,
+      "months": 1.5,
+      "extraPerAcre": 0.4968,
+      "extraTonnes": 9.936,
+      "revenue": 496800,
+      "revenueUsd": 3851.16279069767,
+      "revenuePerAcre": 24840,
+      "rate": 350,
+      "seasonPrice": 15000,
+      "seasonUsd": 116.279069767442,
+      "seasonPerAcre": 750,
+      "priceShare": 0.0301932367149758,
+      "returnMultiple": 33.12
+    }
+  },
+  {
+    "input": {
+      "crop": "onion",
+      "irrigation": "rain",
+      "acres": 20,
+      "stage": "onion-11",
+      "plan": "weekly"
+    },
+    "expected": {
+      "price": 50,
+      "baseline": 5.1,
+      "potential": 12,
+      "gap": 6.9,
+      "stageShare": 0.12,
+      "deliveryShare": 0.8,
+      "months": 1.5,
+      "extraPerAcre": 0.6624,
+      "extraTonnes": 13.248,
+      "revenue": 662400,
+      "revenueUsd": 5134.88372093023,
+      "revenuePerAcre": 33120,
+      "rate": 500,
+      "seasonPrice": 15000,
+      "seasonUsd": 116.279069767442,
+      "seasonPerAcre": 750,
+      "priceShare": 0.0226449275362319,
+      "returnMultiple": 44.16
+    }
+  },
+  {
+    "input": {
+      "crop": "onion",
+      "irrigation": "rain",
+      "acres": 20,
+      "stage": "onion-12",
+      "plan": "monthly"
+    },
+    "expected": {
+      "price": 50,
+      "baseline": 5.1,
+      "potential": 12,
+      "gap": 6.9,
+      "stageShare": 0.05,
+      "deliveryShare": 0.4,
+      "months": 1,
+      "extraPerAcre": 0.138,
+      "extraTonnes": 2.76,
+      "revenue": 138000,
+      "revenueUsd": 1069.76744186047,
+      "revenuePerAcre": 6900,
+      "rate": 200,
+      "seasonPrice": 15000,
+      "seasonUsd": 116.279069767442,
+      "seasonPerAcre": 750,
+      "priceShare": 0.108695652173913,
+      "returnMultiple": 9.2
+    }
+  },
+  {
+    "input": {
+      "crop": "onion",
+      "irrigation": "rain",
+      "acres": 20,
+      "stage": "onion-12",
+      "plan": "fortnightly"
+    },
+    "expected": {
+      "price": 50,
+      "baseline": 5.1,
+      "potential": 12,
+      "gap": 6.9,
+      "stageShare": 0.05,
+      "deliveryShare": 0.6,
+      "months": 1,
+      "extraPerAcre": 0.207,
+      "extraTonnes": 4.14,
+      "revenue": 207000,
+      "revenueUsd": 1604.6511627907,
+      "revenuePerAcre": 10350,
+      "rate": 350,
+      "seasonPrice": 15000,
+      "seasonUsd": 116.279069767442,
+      "seasonPerAcre": 750,
+      "priceShare": 0.072463768115942,
+      "returnMultiple": 13.8
+    }
+  },
+  {
+    "input": {
+      "crop": "onion",
+      "irrigation": "rain",
+      "acres": 20,
+      "stage": "onion-12",
+      "plan": "weekly"
+    },
+    "expected": {
+      "price": 50,
+      "baseline": 5.1,
+      "potential": 12,
+      "gap": 6.9,
+      "stageShare": 0.05,
+      "deliveryShare": 0.8,
+      "months": 1,
+      "extraPerAcre": 0.276,
+      "extraTonnes": 5.52,
+      "revenue": 276000,
+      "revenueUsd": 2139.53488372093,
+      "revenuePerAcre": 13800,
+      "rate": 500,
+      "seasonPrice": 15000,
+      "seasonUsd": 116.279069767442,
+      "seasonPerAcre": 750,
+      "priceShare": 0.0543478260869565,
+      "returnMultiple": 18.4
+    }
+  },
+  {
+    "input": {
+      "crop": "onion",
+      "irrigation": "furrow",
+      "acres": 20,
+      "stage": "onion-7",
+      "plan": "monthly"
+    },
+    "expected": {
+      "price": 50,
+      "baseline": 6,
+      "potential": 15,
+      "gap": 9,
+      "stageShare": 0.4,
+      "deliveryShare": 0.4,
+      "months": 5,
+      "extraPerAcre": 1.44,
+      "extraTonnes": 28.8,
+      "revenue": 1440000,
+      "revenueUsd": 11162.7906976744,
+      "revenuePerAcre": 72000,
+      "rate": 200,
+      "seasonPrice": 20000,
+      "seasonUsd": 155.038759689922,
+      "seasonPerAcre": 1000,
+      "priceShare": 0.0138888888888889,
+      "returnMultiple": 72
+    }
+  },
+  {
+    "input": {
+      "crop": "onion",
+      "irrigation": "furrow",
+      "acres": 20,
+      "stage": "onion-7",
+      "plan": "fortnightly"
+    },
+    "expected": {
+      "price": 50,
+      "baseline": 6,
+      "potential": 15,
+      "gap": 9,
+      "stageShare": 0.4,
+      "deliveryShare": 0.6,
+      "months": 5,
+      "extraPerAcre": 2.16,
+      "extraTonnes": 43.2,
+      "revenue": 2160000,
+      "revenueUsd": 16744.1860465116,
+      "revenuePerAcre": 108000,
+      "rate": 350,
+      "seasonPrice": 35000,
+      "seasonUsd": 271.317829457364,
+      "seasonPerAcre": 1750,
+      "priceShare": 0.0162037037037037,
+      "returnMultiple": 61.7142857142857
+    }
+  },
+  {
+    "input": {
+      "crop": "onion",
+      "irrigation": "furrow",
+      "acres": 20,
+      "stage": "onion-7",
+      "plan": "weekly"
+    },
+    "expected": {
+      "price": 50,
+      "baseline": 6,
+      "potential": 15,
+      "gap": 9,
+      "stageShare": 0.4,
+      "deliveryShare": 0.8,
+      "months": 5,
+      "extraPerAcre": 2.88,
+      "extraTonnes": 57.6,
+      "revenue": 2880000,
+      "revenueUsd": 22325.5813953488,
+      "revenuePerAcre": 144000,
+      "rate": 500,
+      "seasonPrice": 50000,
+      "seasonUsd": 387.596899224806,
+      "seasonPerAcre": 2500,
+      "priceShare": 0.0173611111111111,
+      "returnMultiple": 57.6
+    }
+  },
+  {
+    "input": {
+      "crop": "onion",
+      "irrigation": "furrow",
+      "acres": 20,
+      "stage": "onion-8",
+      "plan": "monthly"
+    },
+    "expected": {
+      "price": 50,
+      "baseline": 6,
+      "potential": 15,
+      "gap": 9,
+      "stageShare": 0.3,
+      "deliveryShare": 0.4,
+      "months": 4,
+      "extraPerAcre": 1.08,
+      "extraTonnes": 21.6,
+      "revenue": 1080000,
+      "revenueUsd": 8372.09302325581,
+      "revenuePerAcre": 54000,
+      "rate": 200,
+      "seasonPrice": 16000,
+      "seasonUsd": 124.031007751938,
+      "seasonPerAcre": 800,
+      "priceShare": 0.0148148148148148,
+      "returnMultiple": 67.5
+    }
+  },
+  {
+    "input": {
+      "crop": "onion",
+      "irrigation": "furrow",
+      "acres": 20,
+      "stage": "onion-8",
+      "plan": "fortnightly"
+    },
+    "expected": {
+      "price": 50,
+      "baseline": 6,
+      "potential": 15,
+      "gap": 9,
+      "stageShare": 0.3,
+      "deliveryShare": 0.6,
+      "months": 4,
+      "extraPerAcre": 1.62,
+      "extraTonnes": 32.4,
+      "revenue": 1620000,
+      "revenueUsd": 12558.1395348837,
+      "revenuePerAcre": 81000,
+      "rate": 350,
+      "seasonPrice": 28000,
+      "seasonUsd": 217.054263565891,
+      "seasonPerAcre": 1400,
+      "priceShare": 0.017283950617284,
+      "returnMultiple": 57.8571428571429
+    }
+  },
+  {
+    "input": {
+      "crop": "onion",
+      "irrigation": "furrow",
+      "acres": 20,
+      "stage": "onion-8",
+      "plan": "weekly"
+    },
+    "expected": {
+      "price": 50,
+      "baseline": 6,
+      "potential": 15,
+      "gap": 9,
+      "stageShare": 0.3,
+      "deliveryShare": 0.8,
+      "months": 4,
+      "extraPerAcre": 2.16,
+      "extraTonnes": 43.2,
+      "revenue": 2160000,
+      "revenueUsd": 16744.1860465116,
+      "revenuePerAcre": 108000,
+      "rate": 500,
+      "seasonPrice": 40000,
+      "seasonUsd": 310.077519379845,
+      "seasonPerAcre": 2000,
+      "priceShare": 0.0185185185185185,
+      "returnMultiple": 54
+    }
+  },
+  {
+    "input": {
+      "crop": "onion",
+      "irrigation": "furrow",
+      "acres": 20,
+      "stage": "onion-9",
+      "plan": "monthly"
+    },
+    "expected": {
+      "price": 50,
+      "baseline": 6,
+      "potential": 15,
+      "gap": 9,
+      "stageShare": 0.25,
+      "deliveryShare": 0.4,
+      "months": 3.5,
+      "extraPerAcre": 0.9,
+      "extraTonnes": 18,
+      "revenue": 900000,
+      "revenueUsd": 6976.74418604651,
+      "revenuePerAcre": 45000,
+      "rate": 200,
+      "seasonPrice": 15000,
+      "seasonUsd": 116.279069767442,
+      "seasonPerAcre": 750,
+      "priceShare": 0.0166666666666667,
+      "returnMultiple": 60
+    }
+  },
+  {
+    "input": {
+      "crop": "onion",
+      "irrigation": "furrow",
+      "acres": 20,
+      "stage": "onion-9",
+      "plan": "fortnightly"
+    },
+    "expected": {
+      "price": 50,
+      "baseline": 6,
+      "potential": 15,
+      "gap": 9,
+      "stageShare": 0.25,
+      "deliveryShare": 0.6,
+      "months": 3.5,
+      "extraPerAcre": 1.35,
+      "extraTonnes": 27,
+      "revenue": 1350000,
+      "revenueUsd": 10465.1162790698,
+      "revenuePerAcre": 67500,
+      "rate": 350,
+      "seasonPrice": 24500,
+      "seasonUsd": 189.922480620155,
+      "seasonPerAcre": 1225,
+      "priceShare": 0.0181481481481482,
+      "returnMultiple": 55.1020408163265
+    }
+  },
+  {
+    "input": {
+      "crop": "onion",
+      "irrigation": "furrow",
+      "acres": 20,
+      "stage": "onion-9",
+      "plan": "weekly"
+    },
+    "expected": {
+      "price": 50,
+      "baseline": 6,
+      "potential": 15,
+      "gap": 9,
+      "stageShare": 0.25,
+      "deliveryShare": 0.8,
+      "months": 3.5,
+      "extraPerAcre": 1.8,
+      "extraTonnes": 36,
+      "revenue": 1800000,
+      "revenueUsd": 13953.488372093,
+      "revenuePerAcre": 90000,
+      "rate": 500,
+      "seasonPrice": 35000,
+      "seasonUsd": 271.317829457364,
+      "seasonPerAcre": 1750,
+      "priceShare": 0.0194444444444444,
+      "returnMultiple": 51.4285714285714
+    }
+  },
+  {
+    "input": {
+      "crop": "onion",
+      "irrigation": "furrow",
+      "acres": 20,
+      "stage": "onion-10",
+      "plan": "monthly"
+    },
+    "expected": {
+      "price": 50,
+      "baseline": 6,
+      "potential": 15,
+      "gap": 9,
+      "stageShare": 0.18,
+      "deliveryShare": 0.4,
+      "months": 2.5,
+      "extraPerAcre": 0.648,
+      "extraTonnes": 12.96,
+      "revenue": 648000,
+      "revenueUsd": 5023.25581395349,
+      "revenuePerAcre": 32400,
+      "rate": 200,
+      "seasonPrice": 15000,
+      "seasonUsd": 116.279069767442,
+      "seasonPerAcre": 750,
+      "priceShare": 0.0231481481481481,
+      "returnMultiple": 43.2
+    }
+  },
+  {
+    "input": {
+      "crop": "onion",
+      "irrigation": "furrow",
+      "acres": 20,
+      "stage": "onion-10",
+      "plan": "fortnightly"
+    },
+    "expected": {
+      "price": 50,
+      "baseline": 6,
+      "potential": 15,
+      "gap": 9,
+      "stageShare": 0.18,
+      "deliveryShare": 0.6,
+      "months": 2.5,
+      "extraPerAcre": 0.972,
+      "extraTonnes": 19.44,
+      "revenue": 972000,
+      "revenueUsd": 7534.88372093023,
+      "revenuePerAcre": 48600,
+      "rate": 350,
+      "seasonPrice": 17500,
+      "seasonUsd": 135.658914728682,
+      "seasonPerAcre": 875,
+      "priceShare": 0.0180041152263375,
+      "returnMultiple": 55.5428571428571
+    }
+  },
+  {
+    "input": {
+      "crop": "onion",
+      "irrigation": "furrow",
+      "acres": 20,
+      "stage": "onion-10",
+      "plan": "weekly"
+    },
+    "expected": {
+      "price": 50,
+      "baseline": 6,
+      "potential": 15,
+      "gap": 9,
+      "stageShare": 0.18,
+      "deliveryShare": 0.8,
+      "months": 2.5,
+      "extraPerAcre": 1.296,
+      "extraTonnes": 25.92,
+      "revenue": 1296000,
+      "revenueUsd": 10046.511627907,
+      "revenuePerAcre": 64800,
+      "rate": 500,
+      "seasonPrice": 25000,
+      "seasonUsd": 193.798449612403,
+      "seasonPerAcre": 1250,
+      "priceShare": 0.0192901234567901,
+      "returnMultiple": 51.84
+    }
+  },
+  {
+    "input": {
+      "crop": "onion",
+      "irrigation": "furrow",
+      "acres": 20,
+      "stage": "onion-11",
+      "plan": "monthly"
+    },
+    "expected": {
+      "price": 50,
+      "baseline": 6,
+      "potential": 15,
+      "gap": 9,
+      "stageShare": 0.12,
+      "deliveryShare": 0.4,
+      "months": 1.5,
+      "extraPerAcre": 0.432,
+      "extraTonnes": 8.64,
+      "revenue": 432000,
+      "revenueUsd": 3348.83720930233,
+      "revenuePerAcre": 21600,
+      "rate": 200,
+      "seasonPrice": 15000,
+      "seasonUsd": 116.279069767442,
+      "seasonPerAcre": 750,
+      "priceShare": 0.0347222222222222,
+      "returnMultiple": 28.8
+    }
+  },
+  {
+    "input": {
+      "crop": "onion",
+      "irrigation": "furrow",
+      "acres": 20,
+      "stage": "onion-11",
+      "plan": "fortnightly"
+    },
+    "expected": {
+      "price": 50,
+      "baseline": 6,
+      "potential": 15,
+      "gap": 9,
+      "stageShare": 0.12,
+      "deliveryShare": 0.6,
+      "months": 1.5,
+      "extraPerAcre": 0.648,
+      "extraTonnes": 12.96,
+      "revenue": 648000,
+      "revenueUsd": 5023.25581395349,
+      "revenuePerAcre": 32400,
+      "rate": 350,
+      "seasonPrice": 15000,
+      "seasonUsd": 116.279069767442,
+      "seasonPerAcre": 750,
+      "priceShare": 0.0231481481481481,
+      "returnMultiple": 43.2
+    }
+  },
+  {
+    "input": {
+      "crop": "onion",
+      "irrigation": "furrow",
+      "acres": 20,
+      "stage": "onion-11",
+      "plan": "weekly"
+    },
+    "expected": {
+      "price": 50,
+      "baseline": 6,
+      "potential": 15,
+      "gap": 9,
+      "stageShare": 0.12,
+      "deliveryShare": 0.8,
+      "months": 1.5,
+      "extraPerAcre": 0.864,
+      "extraTonnes": 17.28,
+      "revenue": 864000,
+      "revenueUsd": 6697.67441860465,
+      "revenuePerAcre": 43200,
+      "rate": 500,
+      "seasonPrice": 15000,
+      "seasonUsd": 116.279069767442,
+      "seasonPerAcre": 750,
+      "priceShare": 0.0173611111111111,
+      "returnMultiple": 57.6
+    }
+  },
+  {
+    "input": {
+      "crop": "onion",
+      "irrigation": "furrow",
+      "acres": 20,
+      "stage": "onion-12",
+      "plan": "monthly"
+    },
+    "expected": {
+      "price": 50,
+      "baseline": 6,
+      "potential": 15,
+      "gap": 9,
+      "stageShare": 0.05,
+      "deliveryShare": 0.4,
+      "months": 1,
+      "extraPerAcre": 0.18,
+      "extraTonnes": 3.6,
+      "revenue": 180000,
+      "revenueUsd": 1395.3488372093,
+      "revenuePerAcre": 9000,
+      "rate": 200,
+      "seasonPrice": 15000,
+      "seasonUsd": 116.279069767442,
+      "seasonPerAcre": 750,
+      "priceShare": 0.0833333333333333,
+      "returnMultiple": 12
+    }
+  },
+  {
+    "input": {
+      "crop": "onion",
+      "irrigation": "furrow",
+      "acres": 20,
+      "stage": "onion-12",
+      "plan": "fortnightly"
+    },
+    "expected": {
+      "price": 50,
+      "baseline": 6,
+      "potential": 15,
+      "gap": 9,
+      "stageShare": 0.05,
+      "deliveryShare": 0.6,
+      "months": 1,
+      "extraPerAcre": 0.27,
+      "extraTonnes": 5.4,
+      "revenue": 270000,
+      "revenueUsd": 2093.02325581395,
+      "revenuePerAcre": 13500,
+      "rate": 350,
+      "seasonPrice": 15000,
+      "seasonUsd": 116.279069767442,
+      "seasonPerAcre": 750,
+      "priceShare": 0.0555555555555556,
+      "returnMultiple": 18
+    }
+  },
+  {
+    "input": {
+      "crop": "onion",
+      "irrigation": "furrow",
+      "acres": 20,
+      "stage": "onion-12",
+      "plan": "weekly"
+    },
+    "expected": {
+      "price": 50,
+      "baseline": 6,
+      "potential": 15,
+      "gap": 9,
+      "stageShare": 0.05,
+      "deliveryShare": 0.8,
+      "months": 1,
+      "extraPerAcre": 0.36,
+      "extraTonnes": 7.2,
+      "revenue": 360000,
+      "revenueUsd": 2790.69767441861,
+      "revenuePerAcre": 18000,
+      "rate": 500,
+      "seasonPrice": 15000,
+      "seasonUsd": 116.279069767442,
+      "seasonPerAcre": 750,
+      "priceShare": 0.0416666666666667,
+      "returnMultiple": 24
+    }
+  },
+  {
+    "input": {
+      "crop": "onion",
+      "irrigation": "drip",
+      "acres": 20,
+      "stage": "onion-7",
+      "plan": "monthly"
+    },
+    "expected": {
+      "price": 50,
+      "baseline": 6.3,
+      "potential": 16.5,
+      "gap": 10.2,
+      "stageShare": 0.4,
+      "deliveryShare": 0.4,
+      "months": 5,
+      "extraPerAcre": 1.632,
+      "extraTonnes": 32.64,
+      "revenue": 1632000,
+      "revenueUsd": 12651.1627906977,
+      "revenuePerAcre": 81600,
+      "rate": 200,
+      "seasonPrice": 20000,
+      "seasonUsd": 155.038759689922,
+      "seasonPerAcre": 1000,
+      "priceShare": 0.0122549019607843,
+      "returnMultiple": 81.6
+    }
+  },
+  {
+    "input": {
+      "crop": "onion",
+      "irrigation": "drip",
+      "acres": 20,
+      "stage": "onion-7",
+      "plan": "fortnightly"
+    },
+    "expected": {
+      "price": 50,
+      "baseline": 6.3,
+      "potential": 16.5,
+      "gap": 10.2,
+      "stageShare": 0.4,
+      "deliveryShare": 0.6,
+      "months": 5,
+      "extraPerAcre": 2.448,
+      "extraTonnes": 48.96,
+      "revenue": 2448000,
+      "revenueUsd": 18976.7441860465,
+      "revenuePerAcre": 122400,
+      "rate": 350,
+      "seasonPrice": 35000,
+      "seasonUsd": 271.317829457364,
+      "seasonPerAcre": 1750,
+      "priceShare": 0.014297385620915,
+      "returnMultiple": 69.9428571428571
+    }
+  },
+  {
+    "input": {
+      "crop": "onion",
+      "irrigation": "drip",
+      "acres": 20,
+      "stage": "onion-7",
+      "plan": "weekly"
+    },
+    "expected": {
+      "price": 50,
+      "baseline": 6.3,
+      "potential": 16.5,
+      "gap": 10.2,
+      "stageShare": 0.4,
+      "deliveryShare": 0.8,
+      "months": 5,
+      "extraPerAcre": 3.264,
+      "extraTonnes": 65.28,
+      "revenue": 3264000,
+      "revenueUsd": 25302.3255813953,
+      "revenuePerAcre": 163200,
+      "rate": 500,
+      "seasonPrice": 50000,
+      "seasonUsd": 387.596899224806,
+      "seasonPerAcre": 2500,
+      "priceShare": 0.0153186274509804,
+      "returnMultiple": 65.28
+    }
+  },
+  {
+    "input": {
+      "crop": "onion",
+      "irrigation": "drip",
+      "acres": 20,
+      "stage": "onion-8",
+      "plan": "monthly"
+    },
+    "expected": {
+      "price": 50,
+      "baseline": 6.3,
+      "potential": 16.5,
+      "gap": 10.2,
+      "stageShare": 0.3,
+      "deliveryShare": 0.4,
+      "months": 4,
+      "extraPerAcre": 1.224,
+      "extraTonnes": 24.48,
+      "revenue": 1224000,
+      "revenueUsd": 9488.37209302326,
+      "revenuePerAcre": 61200,
+      "rate": 200,
+      "seasonPrice": 16000,
+      "seasonUsd": 124.031007751938,
+      "seasonPerAcre": 800,
+      "priceShare": 0.0130718954248366,
+      "returnMultiple": 76.5
+    }
+  },
+  {
+    "input": {
+      "crop": "onion",
+      "irrigation": "drip",
+      "acres": 20,
+      "stage": "onion-8",
+      "plan": "fortnightly"
+    },
+    "expected": {
+      "price": 50,
+      "baseline": 6.3,
+      "potential": 16.5,
+      "gap": 10.2,
+      "stageShare": 0.3,
+      "deliveryShare": 0.6,
+      "months": 4,
+      "extraPerAcre": 1.836,
+      "extraTonnes": 36.72,
+      "revenue": 1836000,
+      "revenueUsd": 14232.5581395349,
+      "revenuePerAcre": 91800,
+      "rate": 350,
+      "seasonPrice": 28000,
+      "seasonUsd": 217.054263565891,
+      "seasonPerAcre": 1400,
+      "priceShare": 0.0152505446623094,
+      "returnMultiple": 65.5714285714286
+    }
+  },
+  {
+    "input": {
+      "crop": "onion",
+      "irrigation": "drip",
+      "acres": 20,
+      "stage": "onion-8",
+      "plan": "weekly"
+    },
+    "expected": {
+      "price": 50,
+      "baseline": 6.3,
+      "potential": 16.5,
+      "gap": 10.2,
+      "stageShare": 0.3,
+      "deliveryShare": 0.8,
+      "months": 4,
+      "extraPerAcre": 2.448,
+      "extraTonnes": 48.96,
+      "revenue": 2448000,
+      "revenueUsd": 18976.7441860465,
+      "revenuePerAcre": 122400,
+      "rate": 500,
+      "seasonPrice": 40000,
+      "seasonUsd": 310.077519379845,
+      "seasonPerAcre": 2000,
+      "priceShare": 0.0163398692810458,
+      "returnMultiple": 61.2
+    }
+  },
+  {
+    "input": {
+      "crop": "onion",
+      "irrigation": "drip",
+      "acres": 20,
+      "stage": "onion-9",
+      "plan": "monthly"
+    },
+    "expected": {
+      "price": 50,
+      "baseline": 6.3,
+      "potential": 16.5,
+      "gap": 10.2,
+      "stageShare": 0.25,
+      "deliveryShare": 0.4,
+      "months": 3.5,
+      "extraPerAcre": 1.02,
+      "extraTonnes": 20.4,
+      "revenue": 1020000,
+      "revenueUsd": 7906.97674418605,
+      "revenuePerAcre": 51000,
+      "rate": 200,
+      "seasonPrice": 15000,
+      "seasonUsd": 116.279069767442,
+      "seasonPerAcre": 750,
+      "priceShare": 0.0147058823529412,
+      "returnMultiple": 68
+    }
+  },
+  {
+    "input": {
+      "crop": "onion",
+      "irrigation": "drip",
+      "acres": 20,
+      "stage": "onion-9",
+      "plan": "fortnightly"
+    },
+    "expected": {
+      "price": 50,
+      "baseline": 6.3,
+      "potential": 16.5,
+      "gap": 10.2,
+      "stageShare": 0.25,
+      "deliveryShare": 0.6,
+      "months": 3.5,
+      "extraPerAcre": 1.53,
+      "extraTonnes": 30.6,
+      "revenue": 1530000,
+      "revenueUsd": 11860.4651162791,
+      "revenuePerAcre": 76500,
+      "rate": 350,
+      "seasonPrice": 24500,
+      "seasonUsd": 189.922480620155,
+      "seasonPerAcre": 1225,
+      "priceShare": 0.0160130718954248,
+      "returnMultiple": 62.4489795918367
+    }
+  },
+  {
+    "input": {
+      "crop": "onion",
+      "irrigation": "drip",
+      "acres": 20,
+      "stage": "onion-9",
+      "plan": "weekly"
+    },
+    "expected": {
+      "price": 50,
+      "baseline": 6.3,
+      "potential": 16.5,
+      "gap": 10.2,
+      "stageShare": 0.25,
+      "deliveryShare": 0.8,
+      "months": 3.5,
+      "extraPerAcre": 2.04,
+      "extraTonnes": 40.8,
+      "revenue": 2040000,
+      "revenueUsd": 15813.9534883721,
+      "revenuePerAcre": 102000,
+      "rate": 500,
+      "seasonPrice": 35000,
+      "seasonUsd": 271.317829457364,
+      "seasonPerAcre": 1750,
+      "priceShare": 0.017156862745098,
+      "returnMultiple": 58.2857142857143
+    }
+  },
+  {
+    "input": {
+      "crop": "onion",
+      "irrigation": "drip",
+      "acres": 20,
+      "stage": "onion-10",
+      "plan": "monthly"
+    },
+    "expected": {
+      "price": 50,
+      "baseline": 6.3,
+      "potential": 16.5,
+      "gap": 10.2,
+      "stageShare": 0.18,
+      "deliveryShare": 0.4,
+      "months": 2.5,
+      "extraPerAcre": 0.7344,
+      "extraTonnes": 14.688,
+      "revenue": 734400,
+      "revenueUsd": 5693.02325581395,
+      "revenuePerAcre": 36720,
+      "rate": 200,
+      "seasonPrice": 15000,
+      "seasonUsd": 116.279069767442,
+      "seasonPerAcre": 750,
+      "priceShare": 0.0204248366013072,
+      "returnMultiple": 48.96
+    }
+  },
+  {
+    "input": {
+      "crop": "onion",
+      "irrigation": "drip",
+      "acres": 20,
+      "stage": "onion-10",
+      "plan": "fortnightly"
+    },
+    "expected": {
+      "price": 50,
+      "baseline": 6.3,
+      "potential": 16.5,
+      "gap": 10.2,
+      "stageShare": 0.18,
+      "deliveryShare": 0.6,
+      "months": 2.5,
+      "extraPerAcre": 1.1016,
+      "extraTonnes": 22.032,
+      "revenue": 1101600,
+      "revenueUsd": 8539.53488372093,
+      "revenuePerAcre": 55080,
+      "rate": 350,
+      "seasonPrice": 17500,
+      "seasonUsd": 135.658914728682,
+      "seasonPerAcre": 875,
+      "priceShare": 0.0158859840232389,
+      "returnMultiple": 62.9485714285714
+    }
+  },
+  {
+    "input": {
+      "crop": "onion",
+      "irrigation": "drip",
+      "acres": 20,
+      "stage": "onion-10",
+      "plan": "weekly"
+    },
+    "expected": {
+      "price": 50,
+      "baseline": 6.3,
+      "potential": 16.5,
+      "gap": 10.2,
+      "stageShare": 0.18,
+      "deliveryShare": 0.8,
+      "months": 2.5,
+      "extraPerAcre": 1.4688,
+      "extraTonnes": 29.376,
+      "revenue": 1468800,
+      "revenueUsd": 11386.0465116279,
+      "revenuePerAcre": 73440,
+      "rate": 500,
+      "seasonPrice": 25000,
+      "seasonUsd": 193.798449612403,
+      "seasonPerAcre": 1250,
+      "priceShare": 0.017020697167756,
+      "returnMultiple": 58.752
+    }
+  },
+  {
+    "input": {
+      "crop": "onion",
+      "irrigation": "drip",
+      "acres": 20,
+      "stage": "onion-11",
+      "plan": "monthly"
+    },
+    "expected": {
+      "price": 50,
+      "baseline": 6.3,
+      "potential": 16.5,
+      "gap": 10.2,
+      "stageShare": 0.12,
+      "deliveryShare": 0.4,
+      "months": 1.5,
+      "extraPerAcre": 0.4896,
+      "extraTonnes": 9.792,
+      "revenue": 489600,
+      "revenueUsd": 3795.3488372093,
+      "revenuePerAcre": 24480,
+      "rate": 200,
+      "seasonPrice": 15000,
+      "seasonUsd": 116.279069767442,
+      "seasonPerAcre": 750,
+      "priceShare": 0.0306372549019608,
+      "returnMultiple": 32.64
+    }
+  },
+  {
+    "input": {
+      "crop": "onion",
+      "irrigation": "drip",
+      "acres": 20,
+      "stage": "onion-11",
+      "plan": "fortnightly"
+    },
+    "expected": {
+      "price": 50,
+      "baseline": 6.3,
+      "potential": 16.5,
+      "gap": 10.2,
+      "stageShare": 0.12,
+      "deliveryShare": 0.6,
+      "months": 1.5,
+      "extraPerAcre": 0.7344,
+      "extraTonnes": 14.688,
+      "revenue": 734400,
+      "revenueUsd": 5693.02325581395,
+      "revenuePerAcre": 36720,
+      "rate": 350,
+      "seasonPrice": 15000,
+      "seasonUsd": 116.279069767442,
+      "seasonPerAcre": 750,
+      "priceShare": 0.0204248366013072,
+      "returnMultiple": 48.96
+    }
+  },
+  {
+    "input": {
+      "crop": "onion",
+      "irrigation": "drip",
+      "acres": 20,
+      "stage": "onion-11",
+      "plan": "weekly"
+    },
+    "expected": {
+      "price": 50,
+      "baseline": 6.3,
+      "potential": 16.5,
+      "gap": 10.2,
+      "stageShare": 0.12,
+      "deliveryShare": 0.8,
+      "months": 1.5,
+      "extraPerAcre": 0.9792,
+      "extraTonnes": 19.584,
+      "revenue": 979200,
+      "revenueUsd": 7590.69767441861,
+      "revenuePerAcre": 48960,
+      "rate": 500,
+      "seasonPrice": 15000,
+      "seasonUsd": 116.279069767442,
+      "seasonPerAcre": 750,
+      "priceShare": 0.0153186274509804,
+      "returnMultiple": 65.28
+    }
+  },
+  {
+    "input": {
+      "crop": "onion",
+      "irrigation": "drip",
+      "acres": 20,
+      "stage": "onion-12",
+      "plan": "monthly"
+    },
+    "expected": {
+      "price": 50,
+      "baseline": 6.3,
+      "potential": 16.5,
+      "gap": 10.2,
+      "stageShare": 0.05,
+      "deliveryShare": 0.4,
+      "months": 1,
+      "extraPerAcre": 0.204,
+      "extraTonnes": 4.08,
+      "revenue": 204000,
+      "revenueUsd": 1581.39534883721,
+      "revenuePerAcre": 10200,
+      "rate": 200,
+      "seasonPrice": 15000,
+      "seasonUsd": 116.279069767442,
+      "seasonPerAcre": 750,
+      "priceShare": 0.0735294117647059,
+      "returnMultiple": 13.6
+    }
+  },
+  {
+    "input": {
+      "crop": "onion",
+      "irrigation": "drip",
+      "acres": 20,
+      "stage": "onion-12",
+      "plan": "fortnightly"
+    },
+    "expected": {
+      "price": 50,
+      "baseline": 6.3,
+      "potential": 16.5,
+      "gap": 10.2,
+      "stageShare": 0.05,
+      "deliveryShare": 0.6,
+      "months": 1,
+      "extraPerAcre": 0.306,
+      "extraTonnes": 6.12,
+      "revenue": 306000,
+      "revenueUsd": 2372.09302325581,
+      "revenuePerAcre": 15300,
+      "rate": 350,
+      "seasonPrice": 15000,
+      "seasonUsd": 116.279069767442,
+      "seasonPerAcre": 750,
+      "priceShare": 0.0490196078431373,
+      "returnMultiple": 20.4
+    }
+  },
+  {
+    "input": {
+      "crop": "onion",
+      "irrigation": "drip",
+      "acres": 20,
+      "stage": "onion-12",
+      "plan": "weekly"
+    },
+    "expected": {
+      "price": 50,
+      "baseline": 6.3,
+      "potential": 16.5,
+      "gap": 10.2,
+      "stageShare": 0.05,
+      "deliveryShare": 0.8,
+      "months": 1,
+      "extraPerAcre": 0.408,
+      "extraTonnes": 8.16,
+      "revenue": 408000,
+      "revenueUsd": 3162.79069767442,
+      "revenuePerAcre": 20400,
+      "rate": 500,
+      "seasonPrice": 15000,
+      "seasonUsd": 116.279069767442,
+      "seasonPerAcre": 750,
+      "priceShare": 0.0367647058823529,
+      "returnMultiple": 27.2
+    }
+  }
+]

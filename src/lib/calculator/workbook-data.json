@@ -1,0 +1,187 @@
+{
+  "crops": [
+    {
+      "id": "ware",
+      "name": "Potato (ware)",
+      "group": "Potato",
+      "price": 70,
+      "average": 4.0,
+      "potential": 10.0
+    },
+    {
+      "id": "seed",
+      "name": "Potato (seed)",
+      "group": "Potato",
+      "price": 84,
+      "average": 4.0,
+      "potential": 10.0
+    },
+    {
+      "id": "onion",
+      "name": "Onion (bulb)",
+      "group": "Onion",
+      "price": 50.0,
+      "average": 6.0,
+      "potential": 15.0
+    }
+  ],
+  "irrigations": [
+    {
+      "id": "rain",
+      "name": "Rain-fed",
+      "baseline": 0.85,
+      "potential": 0.8
+    },
+    {
+      "id": "furrow",
+      "name": "Furrow / sprinkler",
+      "baseline": 1.0,
+      "potential": 1.0
+    },
+    {
+      "id": "drip",
+      "name": "Drip",
+      "baseline": 1.05,
+      "potential": 1.1
+    }
+  ],
+  "stages": [
+    {
+      "id": "potato-0",
+      "group": "Potato",
+      "name": "Land prep and planting",
+      "timing": "Day 0 to 7",
+      "watch": "Seed quality, spacing, fertiliser at planting, soil moisture",
+      "share": 0.4,
+      "months": 5.0
+    },
+    {
+      "id": "potato-1",
+      "group": "Potato",
+      "name": "Emergence",
+      "timing": "Day 8 to 30",
+      "watch": "Stand count, gaps, early pests and cutworm",
+      "share": 0.35,
+      "months": 4.5
+    },
+    {
+      "id": "potato-2",
+      "group": "Potato",
+      "name": "Vegetative growth",
+      "timing": "Day 30 to 45",
+      "watch": "Canopy cover, nutrient stress, weeds, early blight risk",
+      "share": 0.3,
+      "months": 4.0
+    },
+    {
+      "id": "potato-3",
+      "group": "Potato",
+      "name": "Tuber initiation and flowering",
+      "timing": "Day 45 to 65",
+      "watch": "Water stress, late blight pressure, hilling",
+      "share": 0.25,
+      "months": 3.0
+    },
+    {
+      "id": "potato-4",
+      "group": "Potato",
+      "name": "Tuber bulking",
+      "timing": "Day 65 to 95",
+      "watch": "Late blight, water, nutrient uptake",
+      "share": 0.12,
+      "months": 2.0
+    },
+    {
+      "id": "potato-5",
+      "group": "Potato",
+      "name": "Maturity and harvest",
+      "timing": "Day 95 to 120+",
+      "watch": "Haulm dying, harvest timing, damage",
+      "share": 0.05,
+      "months": 1.0
+    },
+    {
+      "id": "onion-7",
+      "group": "Onion",
+      "name": "Nursery",
+      "timing": "Week 0 to 6",
+      "watch": "Seedbed health, damping off, thrips, seedling vigour",
+      "share": 0.4,
+      "months": 5.0
+    },
+    {
+      "id": "onion-8",
+      "group": "Onion",
+      "name": "Transplanting and establishment",
+      "timing": "Week 6 to 9",
+      "watch": "Transplant shock, gaps, spacing, early fertiliser",
+      "share": 0.3,
+      "months": 4.0
+    },
+    {
+      "id": "onion-9",
+      "group": "Onion",
+      "name": "Vegetative growth",
+      "timing": "Week 9 to 14",
+      "watch": "Leaf development, nitrogen, weeds, thrips and downy mildew",
+      "share": 0.25,
+      "months": 3.5
+    },
+    {
+      "id": "onion-10",
+      "group": "Onion",
+      "name": "Bulb initiation",
+      "timing": "Week 14 to 17",
+      "watch": "Water stress, purple blotch, thrips",
+      "share": 0.18,
+      "months": 2.5
+    },
+    {
+      "id": "onion-11",
+      "group": "Onion",
+      "name": "Bulb bulking",
+      "timing": "Week 17 to 21",
+      "watch": "Bulb size, irrigation, disease",
+      "share": 0.12,
+      "months": 1.5
+    },
+    {
+      "id": "onion-12",
+      "group": "Onion",
+      "name": "Maturity and curing",
+      "timing": "Week 21 to 24",
+      "watch": "Neck fall, stop irrigation, drying and curing",
+      "share": 0.05,
+      "months": 1.0
+    }
+  ],
+  "plans": [
+    {
+      "id": "monthly",
+      "name": "Monthly (pilot)",
+      "short": "Monthly",
+      "rate": 200.0,
+      "share": 0.4,
+      "description": "One drone flight and scouting report per month, WhatsApp summary."
+    },
+    {
+      "id": "fortnightly",
+      "name": "Every 2 weeks",
+      "short": "Every 2 weeks",
+      "rate": 350.0,
+      "share": 0.6,
+      "description": "Two flights a month, issues caught before they spread."
+    },
+    {
+      "id": "weekly",
+      "name": "Weekly (digital agronomist)",
+      "short": "Weekly",
+      "rate": 500.0,
+      "share": 0.8,
+      "description": "Weekly AI scouting and insights; the agronomist audits and signs off."
+    }
+  ],
+  "exchangeRate": 129,
+  "minimumFee": 15000,
+  "rounding": 100
+}

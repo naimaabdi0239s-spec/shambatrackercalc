@@ -28,3 +28,10 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Calculator architecture
+- Keep workbook tables in the calculator data module and arithmetic in a browser-safe pure engine; this preserves traceability without backend dependencies.
+- Validate inputs both in the UI and engine, and use decimal arithmetic for Excel-compatible rounding; invalid farms must never receive fabricated estimates.
+- Store comparison snapshots only in component state; the calculator requires neither accounts nor persistent storage.
+- Unsupported crops use a validated, encoded mailto request rather than app-generated email or unapproved calculation rules.
+- Keep recalculated workbook numeric fixtures in the existing test folder; they independently check every valid configured crop combination.
