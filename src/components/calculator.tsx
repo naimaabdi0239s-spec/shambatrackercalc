@@ -8,20 +8,6 @@ import { estimateEmail, estimateMailto } from '@/lib/calculator/request';
 
 type Snapshot = { id: number; input: FarmInput; result: FarmResult };
 
-function YieldChart({ result }: { result: FarmResult }) {
-  const scale = 230 / result.potential;
-  return <section className="yield-section">
-    <h3>Your harvest potential</h3><p>Estimated yield · tonnes per acre</p>
-    <svg className="yield-chart" viewBox="0 0 450 136" role="img" aria-label={`Typical yield ${number(result.baseline, 2)}, with service ${number(result.baseline + result.extraPerAcre, 2)}, perfect management ${number(result.potential, 2)} tonnes per acre`}>
-      <line x1="132" x2="132" y1="7" y2="120" className="chart-axis" />
-      <text x="0" y="30" className="chart-label">Typical today</text><rect x="132" y="14" width={result.baseline * scale} height="23" rx="3" className="chart-baseline" /><text x={140 + result.baseline * scale} y="30" className="chart-value">{number(result.baseline, 2)}</text>
-      <text x="0" y="71" className="chart-label">With Shamba Tracker</text><rect x="132" y="55" width={result.baseline * scale} height="23" rx="3" className="chart-baseline" /><rect x={132 + result.baseline * scale} y="55" width={result.extraPerAcre * scale} height="23" rx="2" className="chart-extra" /><text x={140 + (result.baseline + result.extraPerAcre) * scale} y="71" className="chart-value">{number(result.baseline + result.extraPerAcre, 2)}</text>
-      <text x="0" y="112" className="chart-label">Perfect management</text><rect x="132" y="96" width="230" height="23" rx="3" className="chart-potential" /><text x="370" y="112" className="chart-value">{number(result.potential, 2)}</text>
-    </svg>
-    <div className="chart-legend"><span className="legend">Typical yield</span><span className="legend extra">Extra harvest</span><span className="legend potential">Potential yield</span></div>
-  </section>;
-}
-
 function Comparison({ snapshots, onLoad, onDelete }: { snapshots: Snapshot[]; onLoad: (s: Snapshot) => void; onDelete: (id: number) => void }) {
   if (!snapshots.length) return <div className="comparison-empty"><BarChart3 size={35} /><h3>No saved estimates yet</h3><p>Saved farm estimates will appear here for comparison.</p></div>;
   const rows: { label: string; value: (s: Snapshot) => string; emphasis?: boolean }[] = [
@@ -73,7 +59,7 @@ export function Calculator() {
     <div className="field-group"><div className="field-label">Visit frequency</div><div className="choice-row" role="group" aria-label="Visit frequency">{plans.map(p => <Button key={p.id} variant="outline" className={`choice ${farm.plan === p.id ? 'choice-selected' : ''}`} aria-pressed={farm.plan === p.id} onClick={() => update({ plan: p.id })}>{p.short}</Button>)}</div><p className="frequency-note">{plan?.description}</p></div></>}
     </section>
     {otherCrop ? <section className="results empty-results"><Mail size={32} /><span className="eyebrow">A crop-specific estimate</span><h3>Growing something else?</h3><p>Our current estimates cover potatoes, seed potatoes and onions. Email us for an estimate for your crop.</p>{request.success ? <Button asChild className="save-button"><a href={estimateMailto(request.data)}><Mail />Email us for an estimate<ArrowUpRight /></a></Button> : <Button className="save-button" disabled><Mail />Email us for an estimate</Button>}<p>{estimateEmail}</p></section> : result ? <section className="results" aria-live="polite" aria-atomic="true"><span className="eyebrow">What this could add to your farm</span><span className="estimate-badge"><Info size={12} />Estimated, not guaranteed</span><div className="harvest-value">+{number(result.extraTonnes, 1)} <span>t</span></div><p className="result-description">extra harvest · {number(result.extraPerAcre, 2)} tonnes per acre</p><div className="revenue-value">KES {result.revenue >= 1000000 ? `${number(result.revenue / 1000000, 2)} million` : number(result.revenue)}</div><p className="result-description">extra revenue · about USD {number(result.revenueUsd)}</p><p className="return-line">For every <strong>KES 1</strong> spent, about <strong>KES {number(result.returnMultiple, 1)}</strong> in extra revenue.<br />Gross revenue, not net profit.</p><div className="price-block"><div className="eyebrow">Your season price</div><div className="price-row"><strong>KES {number(result.seasonPrice)}</strong><span>USD {number(result.seasonUsd)}</span></div><p className="price-detail">{number(acreage.success ? acreage.data : farm.acres, 2)} acres · {number(result.months, 1)} months · KES {number(result.rate)} / acre / month</p><Button className="save-button" disabled={saved} onClick={save}>{saved ? <Check /> : <Plus />}{saved ? 'Estimate saved' : 'Save for comparison'}</Button></div></section> : <section className="results empty-results"><Info size={30} /><h3>A little more about your farm</h3><p>Enter a valid farm size to see your estimated harvest, revenue and season price.</p></section>}
-    </div>{result && <div className="secondary-grid"><YieldChart result={result} /></div>}
+    </div>
     </>}
     </main>
   </>;
