@@ -55,20 +55,20 @@
   button,a,input,select,summary { -webkit-tap-highlight-color: transparent; }
 }
 .page-width { width: min(1140px, calc(100% - 64px)); margin-inline: auto; }
-.site-header { height: 76px; display: flex; align-items: center; justify-content: space-between; }
-.wordmark { display: flex; gap: 11px; align-items: center; font-family: var(--font-display); font-size: 23px; font-weight: 800; }
-.brand-icon { width: 37px; height: 37px; display: grid; place-items: center; background: var(--primary); color: var(--highlight); border-radius: 6px; }
-.brand-icon svg { width: 25px; height: 25px; }
-.header-label { display: flex; gap: 8px; align-items: center; font-size: 12px; color: var(--muted-foreground); }
-.header-label svg { width: 16px; height: 16px; color: var(--primary); }
-.field-banner { position: relative; height: 195px; overflow: hidden; }
-.field-banner img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 58%; }
-.field-banner::after { content: ''; position: absolute; inset: 0; background: var(--photo-overlay); }
-.banner-copy { position: absolute; z-index: 1; inset: 0; display: flex; flex-direction: column; justify-content: center; color: var(--primary-foreground); }
-.eyebrow { font-size: 10px; letter-spacing: 1.4px; font-weight: 700; text-transform: uppercase; }
-.banner-copy .eyebrow { color: var(--highlight); }
-.banner-copy h1 { margin: 9px 0; font-size: 35px; line-height: 1.15; font-weight: 750; }
-.banner-copy p { margin: 0; font-size: 14px; color: var(--primary-foreground); }
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 .workspace { padding-top: 28px; padding-bottom: 36px; }
 .workspace-heading { display: flex; align-items: center; justify-content: space-between; gap: 16px; margin-bottom: 22px; }
 .workspace-heading h2 { font-size: 22px; margin: 0 0 5px; font-weight: 700; }
@@ -144,31 +144,23 @@
 .assumption-grid p { color: var(--muted-foreground); line-height: 1.6; }
 .disclaimer { display: flex; gap: 8px; align-items: flex-start; font-size: 11px; line-height: 1.6; color: var(--muted-foreground); padding-top: 17px; }
 .disclaimer svg { width: 14px; height: 14px; flex-shrink: 0; margin-top: 2px; }
-.site-footer { border-top: 1px solid var(--border); padding: 21px 0; display: flex; justify-content: space-between; gap: 14px; font-size: 10px; color: var(--muted-foreground); }
+
 .other-crop-field { margin-top: 17px; }
 .other-crop-field label { display: block; font-size: 12px; margin-bottom: 9px; }
-.comparison-table { width: 100%; border-collapse: collapse; font-size: 13px; }
-.comparison-scroll { overflow-x: auto; }
-.comparison-table th,.comparison-table td { text-align: left; padding: 16px 20px; border-bottom: 1px solid var(--border); min-width: 180px; }
-.comparison-table th { background: var(--secondary); font-weight: 600; vertical-align: top; }
-.comparison-table th:first-child,.comparison-table td:first-child { min-width: 180px; }
-.comparison-table th p { font-weight: 400; color: var(--muted-foreground); font-size: 11px; line-height: 1.7; }
-.comparison-table .emphasis-row td { color: var(--primary); font-weight: 650; }
-.comparison-empty { padding: 55px 0; text-align: center; }
-.comparison-empty svg { color: var(--primary); margin-inline: auto; }
-.comparison-empty h3 { font-size: 21px; }
-.comparison-empty p { color: var(--muted-foreground); font-size: 13px; }
+
+
+
+
+
+
+
+
+
+
+
 @media(max-width: 760px) {
  .page-width { width: calc(100% - 36px); }
- .site-header { height: 65px; }
- .wordmark { font-size: 19px; }
- .brand-icon { width: 31px; height: 31px; }
- .header-label { font-size: 10px; }
- .header-label span { display: none; }
- .field-banner { height: 152px; }
- .banner-copy h1 { font-size: 27px; }
- .banner-copy p { font-size: 12px; max-width: 280px; line-height: 1.6; }
- .banner-copy .eyebrow { font-size: 9px; }
+
  .workspace { padding-top: 21px; }
  .workspace-heading { flex-direction: column; align-items: flex-start; gap: 15px; }
  .workspace-heading h2 { font-size: 20px; }
